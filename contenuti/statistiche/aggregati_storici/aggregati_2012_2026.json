@@ -1,0 +1,768 @@
+{
+  "schema": "sssup-aggregati-storici-1",
+  "stato": "ricostruzione_aggregata_da_verificare",
+  "elaborazione": "2026-12-25",
+  "fonte_originale": "voti2012-2026.zip",
+  "sha256_fonte": "72a822e16fd4cfac417d92787f50b4de654ef1ee74234a55b481ad84dcc2bc72",
+  "riservatezza": "Solo aggregati per anno, problema e sottodomanda; nessuna riga per candidato, nominativo, identificativo o voto combinato per persona.",
+  "interpretazione": {
+    "campione": "Record presenti nel singolo documento, non automaticamente numero ufficiale di partecipanti.",
+    "mancanti": "Assenza di voto non equivale a zero.",
+    "punteggio_massimo": "massimo_osservato e il massimo nella fonte e non certifica il massimo teorico.",
+    "top": "Top 5/10/20 NON ricostruiti: la colonna di graduatoria va verificata per anno.",
+    "normalizzazione": "Scale di valutazione e formule differiscono fra annate; non confrontare direttamente i valori grezzi."
+  },
+  "anni": [
+    {
+      "anno": 2012,
+      "record": 50,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 50,
+      "con_alcuni_punteggi": 0,
+      "senza_punteggi_per_problema": 0,
+      "problemi": [
+        {
+          "anno": 2012,
+          "problema": 1,
+          "record_annata": 50,
+          "con_punteggio": 50,
+          "punteggio_mancante": 0,
+          "zero": 5,
+          "credito_positivo": 45,
+          "media": 6.4,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 16,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2012.xls"
+        },
+        {
+          "anno": 2012,
+          "problema": 2,
+          "record_annata": 50,
+          "con_punteggio": 50,
+          "punteggio_mancante": 0,
+          "zero": 19,
+          "credito_positivo": 31,
+          "media": 2.52,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 3,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2012.xls"
+        },
+        {
+          "anno": 2012,
+          "problema": 3,
+          "record_annata": 50,
+          "con_punteggio": 50,
+          "punteggio_mancante": 0,
+          "zero": 12,
+          "credito_positivo": 38,
+          "media": 2.66,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 1,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2012.xls"
+        },
+        {
+          "anno": 2012,
+          "problema": 4,
+          "record_annata": 50,
+          "con_punteggio": 50,
+          "punteggio_mancante": 0,
+          "zero": 16,
+          "credito_positivo": 34,
+          "media": 2.5,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 1,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2012.xls"
+        }
+      ]
+    },
+    {
+      "anno": 2013,
+      "record": 72,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 62,
+      "con_alcuni_punteggi": 0,
+      "senza_punteggi_per_problema": 10,
+      "problemi": [
+        {
+          "anno": 2013,
+          "problema": 1,
+          "record_annata": 72,
+          "con_punteggio": 62,
+          "punteggio_mancante": 10,
+          "zero": 5,
+          "credito_positivo": 57,
+          "media": 5.339,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 12,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2013.xls"
+        },
+        {
+          "anno": 2013,
+          "problema": 2,
+          "record_annata": 72,
+          "con_punteggio": 62,
+          "punteggio_mancante": 10,
+          "zero": 11,
+          "credito_positivo": 51,
+          "media": 3.855,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 9,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2013.xls"
+        },
+        {
+          "anno": 2013,
+          "problema": 3,
+          "record_annata": 72,
+          "con_punteggio": 62,
+          "punteggio_mancante": 10,
+          "zero": 22,
+          "credito_positivo": 40,
+          "media": 2.452,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 1,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2013.xls"
+        },
+        {
+          "anno": 2013,
+          "problema": 4,
+          "record_annata": 72,
+          "con_punteggio": 62,
+          "punteggio_mancante": 10,
+          "zero": 11,
+          "credito_positivo": 51,
+          "media": 6.823,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 33,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2013.xls"
+        }
+      ]
+    },
+    {
+      "anno": 2014,
+      "record": 34,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 34,
+      "con_alcuni_punteggi": 0,
+      "senza_punteggi_per_problema": 0,
+      "problemi": [
+        {
+          "anno": 2014,
+          "problema": 1,
+          "record_annata": 34,
+          "con_punteggio": 34,
+          "punteggio_mancante": 0,
+          "zero": 5,
+          "credito_positivo": 29,
+          "media": 5.147,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 7,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2014.xls"
+        },
+        {
+          "anno": 2014,
+          "problema": 2,
+          "record_annata": 34,
+          "con_punteggio": 34,
+          "punteggio_mancante": 0,
+          "zero": 0,
+          "credito_positivo": 34,
+          "media": 9.529,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 29,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2014.xls"
+        },
+        {
+          "anno": 2014,
+          "problema": 3,
+          "record_annata": 34,
+          "con_punteggio": 34,
+          "punteggio_mancante": 0,
+          "zero": 7,
+          "credito_positivo": 27,
+          "media": 2.706,
+          "massimo_osservato": 9.0,
+          "al_massimo_osservato": 1,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2014.xls"
+        }
+      ]
+    },
+    {
+      "anno": 2015,
+      "record": 0,
+      "disponibilita": "mancante",
+      "con_tutti_i_problemi": 0,
+      "con_alcuni_punteggi": 0,
+      "senza_punteggi_per_problema": 0,
+      "problemi": []
+    },
+    {
+      "anno": 2016,
+      "record": 69,
+      "disponibilita": "solo_graduatoria",
+      "con_tutti_i_problemi": 0,
+      "con_alcuni_punteggi": 0,
+      "senza_punteggi_per_problema": 0,
+      "problemi": []
+    },
+    {
+      "anno": 2017,
+      "record": 139,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 139,
+      "con_alcuni_punteggi": 0,
+      "senza_punteggi_per_problema": 0,
+      "problemi": [
+        {
+          "anno": 2017,
+          "problema": 1,
+          "record_annata": 139,
+          "con_punteggio": 139,
+          "punteggio_mancante": 0,
+          "zero": 35,
+          "credito_positivo": 104,
+          "media": 6.216,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 48,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2017.xlsx"
+        },
+        {
+          "anno": 2017,
+          "problema": 2,
+          "record_annata": 139,
+          "con_punteggio": 139,
+          "punteggio_mancante": 0,
+          "zero": 2,
+          "credito_positivo": 137,
+          "media": 3.482,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 4,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2017.xlsx"
+        },
+        {
+          "anno": 2017,
+          "problema": 3,
+          "record_annata": 139,
+          "con_punteggio": 139,
+          "punteggio_mancante": 0,
+          "zero": 16,
+          "credito_positivo": 123,
+          "media": 4.281,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 8,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2017.xlsx"
+        }
+      ]
+    },
+    {
+      "anno": 2018,
+      "record": 36,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 36,
+      "con_alcuni_punteggi": 0,
+      "senza_punteggi_per_problema": 0,
+      "problemi": [
+        {
+          "anno": 2018,
+          "problema": 1,
+          "record_annata": 36,
+          "con_punteggio": 36,
+          "punteggio_mancante": 0,
+          "zero": 1,
+          "credito_positivo": 35,
+          "media": 15.0,
+          "massimo_osservato": 30.0,
+          "al_massimo_osservato": 1,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2018.xls"
+        },
+        {
+          "anno": 2018,
+          "problema": 2,
+          "record_annata": 36,
+          "con_punteggio": 36,
+          "punteggio_mancante": 0,
+          "zero": 10,
+          "credito_positivo": 26,
+          "media": 14.194,
+          "massimo_osservato": 30.0,
+          "al_massimo_osservato": 3,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2018.xls"
+        },
+        {
+          "anno": 2018,
+          "problema": 3,
+          "record_annata": 36,
+          "con_punteggio": 36,
+          "punteggio_mancante": 0,
+          "zero": 8,
+          "credito_positivo": 28,
+          "media": 9.056,
+          "massimo_osservato": 30.0,
+          "al_massimo_osservato": 1,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2018.xls"
+        }
+      ]
+    },
+    {
+      "anno": 2019,
+      "record": 35,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 35,
+      "con_alcuni_punteggi": 0,
+      "senza_punteggi_per_problema": 0,
+      "problemi": [
+        {
+          "anno": 2019,
+          "problema": 1,
+          "record_annata": 35,
+          "con_punteggio": 35,
+          "punteggio_mancante": 0,
+          "zero": 5,
+          "credito_positivo": 30,
+          "media": 6.524,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 9,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2019.xlsx"
+        },
+        {
+          "anno": 2019,
+          "problema": 2,
+          "record_annata": 35,
+          "con_punteggio": 35,
+          "punteggio_mancante": 0,
+          "zero": 11,
+          "credito_positivo": 24,
+          "media": 3.4,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 5,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2019.xlsx"
+        },
+        {
+          "anno": 2019,
+          "problema": 3,
+          "record_annata": 35,
+          "con_punteggio": 35,
+          "punteggio_mancante": 0,
+          "zero": 4,
+          "credito_positivo": 31,
+          "media": 3.257,
+          "massimo_osservato": 9.0,
+          "al_massimo_osservato": 1,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2019.xlsx"
+        }
+      ]
+    },
+    {
+      "anno": 2020,
+      "record": 101,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 101,
+      "con_alcuni_punteggi": 0,
+      "senza_punteggi_per_problema": 0,
+      "problemi": [
+        {
+          "anno": 2020,
+          "problema": 1,
+          "record_annata": 101,
+          "con_punteggio": 101,
+          "punteggio_mancante": 0,
+          "zero": 46,
+          "credito_positivo": 55,
+          "media": 3.168,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 5,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2020.xlsx"
+        },
+        {
+          "anno": 2020,
+          "problema": 2,
+          "record_annata": 101,
+          "con_punteggio": 101,
+          "punteggio_mancante": 0,
+          "zero": 39,
+          "credito_positivo": 62,
+          "media": 1.827,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 3,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2020.xlsx"
+        },
+        {
+          "anno": 2020,
+          "problema": 3,
+          "record_annata": 101,
+          "con_punteggio": 101,
+          "punteggio_mancante": 0,
+          "zero": 36,
+          "credito_positivo": 65,
+          "media": 1.574,
+          "massimo_osservato": 9.0,
+          "al_massimo_osservato": 1,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2020.xlsx"
+        }
+      ]
+    },
+    {
+      "anno": 2021,
+      "record": 122,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 101,
+      "con_alcuni_punteggi": 2,
+      "senza_punteggi_per_problema": 19,
+      "problemi": [
+        {
+          "anno": 2021,
+          "problema": 1,
+          "record_annata": 122,
+          "con_punteggio": 103,
+          "punteggio_mancante": 19,
+          "zero": 2,
+          "credito_positivo": 101,
+          "media": 5.786,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 4,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2021.xlsx"
+        },
+        {
+          "anno": 2021,
+          "problema": 2,
+          "record_annata": 122,
+          "con_punteggio": 101,
+          "punteggio_mancante": 21,
+          "zero": 3,
+          "credito_positivo": 98,
+          "media": 7.772,
+          "massimo_osservato": 12.0,
+          "al_massimo_osservato": 23,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2021.xlsx"
+        },
+        {
+          "anno": 2021,
+          "problema": 3,
+          "record_annata": 122,
+          "con_punteggio": 103,
+          "punteggio_mancante": 19,
+          "zero": 25,
+          "credito_positivo": 78,
+          "media": 2.951,
+          "massimo_osservato": 12.0,
+          "al_massimo_osservato": 4,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2021.xlsx"
+        }
+      ]
+    },
+    {
+      "anno": 2022,
+      "record": 93,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 92,
+      "con_alcuni_punteggi": 1,
+      "senza_punteggi_per_problema": 0,
+      "problemi": [
+        {
+          "anno": 2022,
+          "problema": 1,
+          "record_annata": 93,
+          "con_punteggio": 93,
+          "punteggio_mancante": 0,
+          "zero": 48,
+          "credito_positivo": 45,
+          "media": 2.355,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 5,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2022.xlsx"
+        },
+        {
+          "anno": 2022,
+          "problema": 2,
+          "record_annata": 93,
+          "con_punteggio": 92,
+          "punteggio_mancante": 1,
+          "zero": 21,
+          "credito_positivo": 71,
+          "media": 2.609,
+          "massimo_osservato": 9.5,
+          "al_massimo_osservato": 3,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2022.xlsx"
+        },
+        {
+          "anno": 2022,
+          "problema": 3,
+          "record_annata": 93,
+          "con_punteggio": 93,
+          "punteggio_mancante": 0,
+          "zero": 9,
+          "credito_positivo": 84,
+          "media": 4.059,
+          "massimo_osservato": 9.5,
+          "al_massimo_osservato": 4,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2022.xlsx"
+        }
+      ]
+    },
+    {
+      "anno": 2023,
+      "record": 107,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 107,
+      "con_alcuni_punteggi": 0,
+      "senza_punteggi_per_problema": 0,
+      "problemi": [
+        {
+          "anno": 2023,
+          "problema": 1,
+          "record_annata": 107,
+          "con_punteggio": 107,
+          "punteggio_mancante": 0,
+          "zero": 5,
+          "credito_positivo": 102,
+          "media": 4.59,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 4,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2023.xlsx"
+        },
+        {
+          "anno": 2023,
+          "problema": 2,
+          "record_annata": 107,
+          "con_punteggio": 107,
+          "punteggio_mancante": 0,
+          "zero": 8,
+          "credito_positivo": 99,
+          "media": 4.864,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 9,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2023.xlsx"
+        },
+        {
+          "anno": 2023,
+          "problema": 3,
+          "record_annata": 107,
+          "con_punteggio": 107,
+          "punteggio_mancante": 0,
+          "zero": 8,
+          "credito_positivo": 99,
+          "media": 3.981,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 2,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2023.xlsx"
+        }
+      ]
+    },
+    {
+      "anno": 2024,
+      "record": 102,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 102,
+      "con_alcuni_punteggi": 0,
+      "senza_punteggi_per_problema": 0,
+      "problemi": [
+        {
+          "anno": 2024,
+          "problema": 1,
+          "record_annata": 102,
+          "con_punteggio": 102,
+          "punteggio_mancante": 0,
+          "zero": 20,
+          "credito_positivo": 82,
+          "media": 11.363,
+          "massimo_osservato": 30.0,
+          "al_massimo_osservato": 3,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2024.xlsx"
+        },
+        {
+          "anno": 2024,
+          "problema": 2,
+          "record_annata": 102,
+          "con_punteggio": 102,
+          "punteggio_mancante": 0,
+          "zero": 27,
+          "credito_positivo": 75,
+          "media": 3.554,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 2,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2024.xlsx"
+        },
+        {
+          "anno": 2024,
+          "problema": 3,
+          "record_annata": 102,
+          "con_punteggio": 102,
+          "punteggio_mancante": 0,
+          "zero": 24,
+          "credito_positivo": 78,
+          "media": 4.917,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 2,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2024.xlsx"
+        }
+      ]
+    },
+    {
+      "anno": 2025,
+      "record": 110,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 109,
+      "con_alcuni_punteggi": 1,
+      "senza_punteggi_per_problema": 0,
+      "problemi": [
+        {
+          "anno": 2025,
+          "problema": 1,
+          "record_annata": 110,
+          "con_punteggio": 110,
+          "punteggio_mancante": 0,
+          "zero": 3,
+          "credito_positivo": 107,
+          "media": 6.787,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 43,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2025.xlsx"
+        },
+        {
+          "anno": 2025,
+          "problema": 2,
+          "record_annata": 110,
+          "con_punteggio": 110,
+          "punteggio_mancante": 0,
+          "zero": 6,
+          "credito_positivo": 104,
+          "media": 4.542,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 5,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2025.xlsx"
+        },
+        {
+          "anno": 2025,
+          "problema": 3,
+          "record_annata": 110,
+          "con_punteggio": 109,
+          "punteggio_mancante": 1,
+          "zero": 35,
+          "credito_positivo": 74,
+          "media": 2.509,
+          "massimo_osservato": 10.0,
+          "al_massimo_osservato": 1,
+          "scala_attestata_dal_foglio": false,
+          "fonte": "2025.xlsx"
+        }
+      ]
+    },
+    {
+      "anno": 2026,
+      "record": 105,
+      "disponibilita": "punteggi_per_problema",
+      "con_tutti_i_problemi": 105,
+      "con_alcuni_punteggi": 0,
+      "senza_punteggi_per_problema": 0,
+      "problemi": [
+        {
+          "anno": 2026,
+          "problema": 1,
+          "record_annata": 105,
+          "con_punteggio": 105,
+          "punteggio_mancante": 0,
+          "zero": 12,
+          "credito_positivo": 93,
+          "media": 9.733,
+          "massimo_osservato": 30.0,
+          "al_massimo_osservato": 2,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2026.xlsx"
+        },
+        {
+          "anno": 2026,
+          "problema": 2,
+          "record_annata": 105,
+          "con_punteggio": 105,
+          "punteggio_mancante": 0,
+          "zero": 3,
+          "credito_positivo": 102,
+          "media": 15.857,
+          "massimo_osservato": 30.0,
+          "al_massimo_osservato": 13,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2026.xlsx"
+        },
+        {
+          "anno": 2026,
+          "problema": 3,
+          "record_annata": 105,
+          "con_punteggio": 105,
+          "punteggio_mancante": 0,
+          "zero": 7,
+          "credito_positivo": 98,
+          "media": 10.167,
+          "massimo_osservato": 30.0,
+          "al_massimo_osservato": 1,
+          "scala_attestata_dal_foglio": true,
+          "fonte": "2026.xlsx"
+        }
+      ]
+    }
+  ],
+  "sottodomande_2020_1": [
+    {
+      "anno": 2020,
+      "problema": 1,
+      "punto": "a",
+      "valutazioni": 101,
+      "credito_positivo": 44,
+      "punteggio_massimo_5": 31,
+      "media": 1.842
+    },
+    {
+      "anno": 2020,
+      "problema": 1,
+      "punto": "b",
+      "valutazioni": 101,
+      "credito_positivo": 47,
+      "punteggio_massimo_5": 24,
+      "media": 1.752
+    },
+    {
+      "anno": 2020,
+      "problema": 1,
+      "punto": "c",
+      "valutazioni": 101,
+      "credito_positivo": 13,
+      "punteggio_massimo_5": 2,
+      "media": 0.337
+    }
+  ]
+}
