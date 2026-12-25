@@ -104,7 +104,7 @@
   function setPanel(panel,open) {
     panel.hidden=!open;
     const button=panel.parentElement.querySelector('button.materials-trigger');
-    const count=panel.querySelectorAll('details.extra').length;
+    const count=Math.max(panel.querySelectorAll('details.extra').length, Number(panel.dataset.expectedCount || 0));
     button.setAttribute('aria-expanded',String(open));
     button.querySelector('.materials-trigger-label').textContent=`${open?'Nascondi':'Mostra'} materiali aggiuntivi (${count})`;
   }
@@ -255,6 +255,10 @@
     const body=el('div','math-body');body.innerHTML=data.sections?.Testo||'';article.append(body);
     if(data.warning)article.append(el('div','problem-alert',data.warning));
     const {extras,count}=makeDetails(data);
+    // SSSUP-COUNT-STATS-20261225: include le statistiche gia' nell'indice sincrono.
+    const hasStats = Array.isArray(window.SSSUP_STATS_KEYS)
+      && window.SSSUP_STATS_KEYS.includes(`SA_${data.year}_${data.number}`);
+    const totalCount = count + (hasStats ? 1 : 0);
     // La stessa numerazione alfabetica del Testo nelle liste corrispondenti
     // di Risposta e Aiutino. Le liste annidate o non corrispondenti restano intatte.
     const questionList=body.querySelector(':scope > ol');
@@ -270,22 +274,22 @@
     }
     if(standalone){
       article.classList.add('standalone-problem');
-      if(count){
+      if(totalCount){
         const title=el('div','standalone-materials-head');
-        title.append(el('h3','',`Materiali aggiuntivi (${count})`));
+        title.append(el('h3','',`Materiali aggiuntivi (${totalCount})`));
         title.append(el('p','', 'Tutte le sezioni sono aperte inizialmente; puoi richiuderle singolarmente.'));
         article.append(title);
         article.append(extras);
       }
-    } else if(count) {
+    } else if(totalCount) {
       const actions=el('div','materials-actions');
       const trigger=el('button','materials-trigger');trigger.type='button';
-      const text=el('span','materials-trigger-label',`Mostra materiali aggiuntivi (${count})`);
+      const text=el('span','materials-trigger-label',`Mostra materiali aggiuntivi (${totalCount})`);
       trigger.append(text);
       trigger.append(el('span','chevron',''));
       trigger.setAttribute('aria-expanded','false');
       const panel=el('div','materials-panel');panel.id=`materiali-${data.year}-${data.number}`;
-      panel.hidden=true;panel.append(extras);
+      panel.hidden=true;panel.dataset.expectedCount=String(totalCount);panel.append(extras);
       trigger.setAttribute('aria-controls',panel.id);
       trigger.addEventListener('click',()=>{setPanel(panel,panel.hidden);requestAnimationFrame(updateStats);});
       actions.append(trigger);

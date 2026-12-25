@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "problema": "SA_2020_1",
+  "anno": 2020,
+  "numero": 1,
+  "titolo": "Problema 2020.1",
+  "elaborati": 101,
+  "analitici_disponibili": 101,
+  "stato": "bozza_da_verificare",
+  "pubblicabile": true,
+  "ai_da_verificare": true,
+  "modalita": "solo_sottodomande",
+  "criterio_sottodomande": "punteggio_pieno",
+  "etichetta_completamento": "Massimo nella griglia storica (5/5)",
+  "conteggi": "griglia_storica_5_punti_per_sottodomanda",
+  "sottodomande": [
+    {
+      "id": "a",
+      "contributo": 44,
+      "sostanzialmente_completo": 31,
+      "non_classificabili": 0
+    },
+    {
+      "id": "b",
+      "contributo": 47,
+      "sostanzialmente_completo": 24,
+      "non_classificabili": 0
+    },
+    {
+      "id": "c",
+      "contributo": 13,
+      "sostanzialmente_completo": 2,
+      "non_classificabili": 0
+    }
+  ],
+  "top_matematica": null,
+  "nota_top": "Le classifiche Top 5/10/20 non sono ancora state ricostruite: resta da verificare quale normalizzazione rappresenti la graduatoria matematica del 2020.",
+  "osservazioni": [
+    "Il punto (c) è risultato particolarmente selettivo: 13 elaborati hanno ottenuto un credito positivo, 2 il massimo della griglia (5/5).",
+    "Il correttore riferisce che (c) era stato largamente sbagliato; ha attribuito fino a 5 punti ai primi due punti e preso nota separatamente del lavoro sul terzo.",
+    "I punteggi per sottodomanda sono quelli della griglia analitica; non coincidono necessariamente con il voto finale del problema."
+  ],
+  "metodologia": "Fonte: griglia Es 1 del tabellone storico 2020, 101 elaborati. Credito positivo = punteggio maggiore di zero; massimo nella griglia = 5/5. Il massimo della griglia non garantisce di per sé la completezza matematica. Le tre colonne analitiche non determinano automaticamente il voto definitivo attribuito al problema.",
+  "fonte_aggregata": "contenuti/statistiche/aggregati_storici/aggregati_2012_2026.json; contenuti/statistiche/aggregati_storici/sottodomande_2020_1.csv",
+  "nota_riservatezza": "Solo aggregati anonimi; il tabellone e le note individuali restano nell archivio privato."
+}

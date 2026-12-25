@@ -48,7 +48,28 @@ def validate(d: dict, filename: str) -> None:
         if not all(isinstance(x,int) for x in (a,b)) or not 0<=b<=a<=n:
             raise ValueError(f'{filename}: conteggi errati nel punto {sub.get("id")}')
     top=d.get('top_matematica')
-    if not isinstance(top,dict) or set(top)!=REQUIRED_TOP:
+    # SSSUP-OPTIONAL-TOP-1: una scheda con soli aggregati puo' non avere
+    # la graduatoria matematica. La sua assenza deve essere esplicita.
+    if top is None:
+        if 'top_matematica' not in d or d.get('modalita') != 'solo_sottodomande':
+            raise ValueError(f'{filename}: assenza Top non dichiarata')
+        if d.get('criterio_sottodomande') != 'punteggio_pieno':
+            raise ValueError(f'{filename}: criterio storico inatteso')
+        na = d.get('analitici_disponibili')
+        if type(na) is not int or not 1 <= na <= n:
+            raise ValueError(f'{filename}: copertura analitica non valida')
+        for sub in ss:
+            missing=sub.get('non_classificabili', 0)
+            if type(missing) is not int or not 0 <= missing <= n-na:
+                raise ValueError(f'{filename}: non classificabili incoerenti')
+            if sub['contributo'] > na or sub['sostanzialmente_completo'] > na:
+                raise ValueError(f'{filename}: sottodomande oltre copertura analitica')
+        for field in ('fonte_aggregata','metodologia','etichetta_completamento','nota_top'):
+            v=d.get(field)
+            if not isinstance(v,str) or not v.strip() or len(v)>2000:
+                raise ValueError(f'{filename}: campo {field} mancante o errato')
+        top = {}
+    elif not isinstance(top,dict) or set(top)!=REQUIRED_TOP:
         raise ValueError(f'{filename}: top 5/10/20 mancanti')
     for key,g in top.items():
         if not isinstance(g,dict) or not isinstance(g.get('effettivi'),int) or g['effettivi']<int(key):

@@ -1,3 +1,4 @@
+/* SSSUP-OPTIONAL-TOP-1 */
 /* SSSUP-2026-ALL-STATS */
 /* ProblemiSSSUP: statistics are a separate, optional layer; no LaTeX/site.js rewriting. */
 (() => {
@@ -185,14 +186,19 @@
       : `${stats.elaborati} elaborati corretti · conteggi anonimi`;
     text(inner,coverageText,'sssup-a-kicker');
     const legend=E('div','sssup-a-legend');
-    const fullLabel = stats.criterio_sottodomande === 'punteggio_pieno' ? 'Punteggio pieno (criterio prudente)' : 'Sostanzialmente completo';
+    const fullLabel = stats.etichetta_completamento || (stats.criterio_sottodomande === 'punteggio_pieno' ? 'Punteggio pieno (criterio prudente)' : 'Sostanzialmente completo');
     for(const [label,cls] of [['Contributo utile','a'],[fullLabel,'b']]) {
       const item=E('span');item.append(E('i',`sssup-a-chip ${cls}`),document.createTextNode(label));legend.append(item);
     }
     inner.append(legend,makeChart(stats));
     if(stats.conteggi==='minimi_documentati_semiautomatici')
       text(inner,'I valori per sottodomanda sono conteggi minimi documentati dai verbalini e richiedono ancora verifica manuale.','sssup-a-note');
-    inner.append(E('h4','','Che cosa hanno fatto i migliori della prova?'),makeTopTable(stats));
+    if (stats.top_matematica) {
+      inner.append(E('h4','','Che cosa hanno fatto i migliori della prova?'),makeTopTable(stats));
+    } else {
+      inner.append(E('h4','','E i migliori della prova?'));
+      text(inner,stats.nota_top || 'Classifica matematica non ancora ricostruita.','sssup-a-note');
+    }
     inner.append(E('h4','','Che cosa suggeriscono le correzioni?'));
     const insights=E('div','sssup-a-takeaways');
     for(const t of stats.osservazioni) insights.append(E('p','',t));
@@ -200,7 +206,7 @@
     const method=E('details','sssup-a-method');
     method.append(E('summary','','Come leggere e interpretare questi dati?'));
     text(method,stats.metodologia);
-    text(method,'Le classifiche Top 5/10/20 si riferiscono alla sola prova di matematica. Nessuna statistica descrive la graduatoria finale d’ammissione.');
+    if (stats.top_matematica) text(method,'Le classifiche Top 5/10/20 si riferiscono alla sola prova di matematica. Nessuna statistica descrive la graduatoria finale d’ammissione.');
     inner.append(method);
     details.append(inner);
     const qs=new URLSearchParams(location.search);
