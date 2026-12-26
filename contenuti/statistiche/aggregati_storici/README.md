@@ -29,3 +29,20 @@ I file versionabili **non contengono righe individuali**, identificativi, nomi, 
 I problemi già sul sito (2021–2026) usano i JSON aggregati in `contenuti/statistiche/SA_ANNO_N.json`; questa base non li sovrascrive e non modifica il visualizzatore. La derivazione dei Top 5/10/20 continua a richiedere le fonti originali private o un'apposita estrazione aggregata documentata.
 
 **Workflow:** elaborare su fonti private → controllare conteggi e classifiche → versare qui soltanto aggregati → preparare/revisionare le schede redazionali del sito → commit. Nessun dato individuale sotto Git.
+
+## Distribuzioni dettagliate dei voti (26/12/2026)
+
+Le 41 serie storiche ora hanno una distribuzione marginale completa dei punteggi per problema, **senza righe per candidato**. Il file canonico delle frequenze è `frequenze_esatte_per_punteggio_2012_2026.csv`; le rappresentazioni alternative sono derivate da esso:
+
+- `distribuzioni_2012_2026.json`: contenitore strutturato, utilizzabile dai futuri componenti del visualizzatore; tiene distinti massimo osservato, scala e numero di voti disponibili.
+- `soglie_cumulative_2012_2026.csv`: conteggi `>=0`, `>=1`, `>=2`, ... e `>0` (quest'ultimo necessario per non confondere epsilon con zero).
+- `qualita_e_granularita_2012_2026.csv`: copertura, voti distinti, valori frazionari, mediana, mancanti e note sulla scala.
+- `scripts/verifica_distribuzioni_storiche.py`: verifica incrociata di JSON, CSV e riepiloghi gia' pubblicati. Eseguire dalla radice con `python3 scripts/verifica_distribuzioni_storiche.py`.
+
+**Granularita':** i numeri provengono dalla ricognizione del 25/12/2026, che raggruppava i valori numerici a 10 decimali. I valori periodici o derivati da formule non vanno presentati con una precisione superiore a quella attestata. Per rappresentare le distribuzioni, preferire frequenze esatte quando sono pochi valori, fasce e cumulative quando i punteggi distinti sono molti, ma senza eliminare la base completa. I quantili si possono ricalcolare dalle frequenze.
+
+**Qualita':** 2014.2 contiene 34 valutazioni documentate, di cui 29 con voto 10; verificare la copertura del campione prima di trarre conclusioni sul concorso intero. I punteggi mancanti non sono zeri, i massimi osservati non certificano la scala teorica, e le annate con scale diverse non sono direttamente confrontabili. Nel 2025 resta da riconciliare il diverso arrotondamento del nuovo archivio con i vecchi tabelloni.
+
+**Privacy:** le distribuzioni sono aggregati marginali per problema. Non contengono nomi, identificativi o vettori di punteggi individuali. Valori con frequenza unitaria richiedono comunque prudenza nella pubblicazione e non autorizzano collegamenti a identita' o graduatorie. **Nessun file originale o record per persona deve essere messo sotto Git.**
+
+Il sito non viene modificato da questa acquisizione; le schede statistiche esistenti rimangono inalterate.

@@ -1,0 +1,3298 @@
+{
+  "schema": "sssup-distribuzioni-storiche-1",
+  "stato": "aggregati_da_verificare_prima_di_pubblicare",
+  "fonte_originale": "voti2012-2026.zip",
+  "sha256_fonte": "72a822e16fd4cfac417d92787f50b4de654ef1ee74234a55b481ad84dcc2bc72",
+  "derivazione": "Ricognizione numerica del 25/12/2026; frequenze per problema e non per candidato.",
+  "granularita": "I punteggi non interi sono raggruppati a 10 cifre decimali nella ricognizione. Non attribuire una precisione matematica maggiore a quella della fonte.",
+  "privacy": "Solo distribuzioni marginali per problema: nessun nome, identificativo, riga per candidato o combinazione individuale di voti.",
+  "interpretazione": {
+    "record": "Record nei tabelloni, non automaticamente partecipanti ufficiali.",
+    "mancanti": "Mancante non equivale a zero.",
+    "max": "Massimo osservato distinto dal massimo teorico.",
+    "scale": "Scale diverse fra problemi/annate; confronti numerici diretti richiedono cautela.",
+    "soglie": "Conteggi >0 e >=t ricavabili esattamente dalle frequenze in questa base.",
+    "fasce": "Intervalli e quantili da definire in sede di visualizzazione, senza ricampionare gli originali."
+  },
+  "anni_senza_distribuzioni_per_problema": [
+    2015,
+    2016
+  ],
+  "serie": [
+    {
+      "anno": 2012,
+      "problema": 1,
+      "fonte_file": "2012.xls",
+      "record_fonte": 50,
+      "punteggi_documentati": 50,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "8.5",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 5
+        },
+        {
+          "voto": "1",
+          "candidati": 7
+        },
+        {
+          "voto": "2",
+          "candidati": 1
+        },
+        {
+          "voto": "3",
+          "candidati": 2
+        },
+        {
+          "voto": "4",
+          "candidati": 1
+        },
+        {
+          "voto": "5",
+          "candidati": 2
+        },
+        {
+          "voto": "6",
+          "candidati": 2
+        },
+        {
+          "voto": "7",
+          "candidati": 2
+        },
+        {
+          "voto": "8",
+          "candidati": 3
+        },
+        {
+          "voto": "9",
+          "candidati": 9
+        },
+        {
+          "voto": "10",
+          "candidati": 16
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2012,
+      "problema": 2,
+      "fonte_file": "2012.xls",
+      "record_fonte": 50,
+      "punteggi_documentati": 50,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "2",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 19
+        },
+        {
+          "voto": "1",
+          "candidati": 2
+        },
+        {
+          "voto": "2",
+          "candidati": 5
+        },
+        {
+          "voto": "3",
+          "candidati": 14
+        },
+        {
+          "voto": "4",
+          "candidati": 3
+        },
+        {
+          "voto": "7",
+          "candidati": 3
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 3
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2012,
+      "problema": 3,
+      "fonte_file": "2012.xls",
+      "record_fonte": 50,
+      "punteggi_documentati": 50,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "2",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 12
+        },
+        {
+          "voto": "1",
+          "candidati": 9
+        },
+        {
+          "voto": "2",
+          "candidati": 8
+        },
+        {
+          "voto": "3",
+          "candidati": 5
+        },
+        {
+          "voto": "4",
+          "candidati": 3
+        },
+        {
+          "voto": "5",
+          "candidati": 7
+        },
+        {
+          "voto": "6",
+          "candidati": 1
+        },
+        {
+          "voto": "7",
+          "candidati": 3
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 1
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2012,
+      "problema": 4,
+      "fonte_file": "2012.xls",
+      "record_fonte": 50,
+      "punteggi_documentati": 50,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "2",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 16
+        },
+        {
+          "voto": "1",
+          "candidati": 8
+        },
+        {
+          "voto": "2",
+          "candidati": 7
+        },
+        {
+          "voto": "3",
+          "candidati": 4
+        },
+        {
+          "voto": "4",
+          "candidati": 2
+        },
+        {
+          "voto": "5",
+          "candidati": 5
+        },
+        {
+          "voto": "6",
+          "candidati": 3
+        },
+        {
+          "voto": "7",
+          "candidati": 3
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 1
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2013,
+      "problema": 1,
+      "fonte_file": "2013.xls",
+      "record_fonte": 72,
+      "punteggi_documentati": 62,
+      "punteggi_mancanti": 10,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "6",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 5
+        },
+        {
+          "voto": "1",
+          "candidati": 5
+        },
+        {
+          "voto": "2",
+          "candidati": 7
+        },
+        {
+          "voto": "3",
+          "candidati": 5
+        },
+        {
+          "voto": "4",
+          "candidati": 4
+        },
+        {
+          "voto": "5",
+          "candidati": 4
+        },
+        {
+          "voto": "6",
+          "candidati": 8
+        },
+        {
+          "voto": "7",
+          "candidati": 7
+        },
+        {
+          "voto": "8",
+          "candidati": 1
+        },
+        {
+          "voto": "9",
+          "candidati": 4
+        },
+        {
+          "voto": "10",
+          "candidati": 12
+        }
+      ],
+      "avvisi": [
+        "Punteggi mancanti nella fonte: non considerarli zeri."
+      ]
+    },
+    {
+      "anno": 2013,
+      "problema": 2,
+      "fonte_file": "2013.xls",
+      "record_fonte": 72,
+      "punteggi_documentati": 62,
+      "punteggi_mancanti": 10,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "3.75",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 11
+        },
+        {
+          "voto": "2",
+          "candidati": 7
+        },
+        {
+          "voto": "2.5",
+          "candidati": 1
+        },
+        {
+          "voto": "3",
+          "candidati": 11
+        },
+        {
+          "voto": "3.5",
+          "candidati": 1
+        },
+        {
+          "voto": "4",
+          "candidati": 17
+        },
+        {
+          "voto": "4.5",
+          "candidati": 1
+        },
+        {
+          "voto": "5",
+          "candidati": 3
+        },
+        {
+          "voto": "8.5",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 9
+        }
+      ],
+      "avvisi": [
+        "Punteggi mancanti nella fonte: non considerarli zeri."
+      ]
+    },
+    {
+      "anno": 2013,
+      "problema": 3,
+      "fonte_file": "2013.xls",
+      "record_fonte": 72,
+      "punteggi_documentati": 62,
+      "punteggi_mancanti": 10,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "1.5",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 22
+        },
+        {
+          "voto": "1",
+          "candidati": 9
+        },
+        {
+          "voto": "2",
+          "candidati": 7
+        },
+        {
+          "voto": "3",
+          "candidati": 4
+        },
+        {
+          "voto": "4",
+          "candidati": 6
+        },
+        {
+          "voto": "5",
+          "candidati": 4
+        },
+        {
+          "voto": "6",
+          "candidati": 4
+        },
+        {
+          "voto": "7",
+          "candidati": 2
+        },
+        {
+          "voto": "8",
+          "candidati": 2
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 1
+        }
+      ],
+      "avvisi": [
+        "Punteggi mancanti nella fonte: non considerarli zeri."
+      ]
+    },
+    {
+      "anno": 2013,
+      "problema": 4,
+      "fonte_file": "2013.xls",
+      "record_fonte": 72,
+      "punteggi_documentati": 62,
+      "punteggi_mancanti": 10,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "10",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 11
+        },
+        {
+          "voto": "1",
+          "candidati": 2
+        },
+        {
+          "voto": "2",
+          "candidati": 4
+        },
+        {
+          "voto": "3",
+          "candidati": 1
+        },
+        {
+          "voto": "4",
+          "candidati": 1
+        },
+        {
+          "voto": "5",
+          "candidati": 1
+        },
+        {
+          "voto": "6",
+          "candidati": 1
+        },
+        {
+          "voto": "7",
+          "candidati": 2
+        },
+        {
+          "voto": "8",
+          "candidati": 3
+        },
+        {
+          "voto": "9",
+          "candidati": 3
+        },
+        {
+          "voto": "10",
+          "candidati": 33
+        }
+      ],
+      "avvisi": [
+        "Punteggi mancanti nella fonte: non considerarli zeri."
+      ]
+    },
+    {
+      "anno": 2014,
+      "problema": 1,
+      "fonte_file": "2014.xls",
+      "record_fonte": 34,
+      "punteggi_documentati": 34,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "5",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 5
+        },
+        {
+          "voto": "1",
+          "candidati": 3
+        },
+        {
+          "voto": "2",
+          "candidati": 1
+        },
+        {
+          "voto": "3",
+          "candidati": 1
+        },
+        {
+          "voto": "4",
+          "candidati": 1
+        },
+        {
+          "voto": "5",
+          "candidati": 10
+        },
+        {
+          "voto": "6",
+          "candidati": 3
+        },
+        {
+          "voto": "8",
+          "candidati": 2
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 7
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2014,
+      "problema": 2,
+      "fonte_file": "2014.xls",
+      "record_fonte": 34,
+      "punteggi_documentati": 34,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "5",
+      "massimo_osservato": "10",
+      "mediana": "10",
+      "frequenze": [
+        {
+          "voto": "5",
+          "candidati": 1
+        },
+        {
+          "voto": "6",
+          "candidati": 2
+        },
+        {
+          "voto": "8",
+          "candidati": 1
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 29
+        }
+      ],
+      "avvisi": [
+        "Caso da verificare: 29 voti 10 su 34 valutazioni documentate; copertura del concorso non attestata."
+      ]
+    },
+    {
+      "anno": 2014,
+      "problema": 3,
+      "fonte_file": "2014.xls",
+      "record_fonte": 34,
+      "punteggi_documentati": 34,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "9",
+      "mediana": "2",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 7
+        },
+        {
+          "voto": "1",
+          "candidati": 3
+        },
+        {
+          "voto": "2",
+          "candidati": 12
+        },
+        {
+          "voto": "3",
+          "candidati": 2
+        },
+        {
+          "voto": "4",
+          "candidati": 3
+        },
+        {
+          "voto": "6",
+          "candidati": 5
+        },
+        {
+          "voto": "8",
+          "candidati": 1
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2017,
+      "problema": 1,
+      "fonte_file": "2017.xlsx",
+      "record_fonte": 139,
+      "punteggi_documentati": 139,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "7.5",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 35
+        },
+        {
+          "voto": "3",
+          "candidati": 6
+        },
+        {
+          "voto": "3.5",
+          "candidati": 1
+        },
+        {
+          "voto": "5",
+          "candidati": 3
+        },
+        {
+          "voto": "6",
+          "candidati": 3
+        },
+        {
+          "voto": "7",
+          "candidati": 3
+        },
+        {
+          "voto": "7.5",
+          "candidati": 33
+        },
+        {
+          "voto": "8",
+          "candidati": 2
+        },
+        {
+          "voto": "9",
+          "candidati": 5
+        },
+        {
+          "voto": "10",
+          "candidati": 48
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2017,
+      "problema": 2,
+      "fonte_file": "2017.xlsx",
+      "record_fonte": 139,
+      "punteggi_documentati": 139,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "3",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 2
+        },
+        {
+          "voto": "1",
+          "candidati": 34
+        },
+        {
+          "voto": "2",
+          "candidati": 25
+        },
+        {
+          "voto": "3",
+          "candidati": 21
+        },
+        {
+          "voto": "4",
+          "candidati": 18
+        },
+        {
+          "voto": "5",
+          "candidati": 11
+        },
+        {
+          "voto": "6",
+          "candidati": 10
+        },
+        {
+          "voto": "7",
+          "candidati": 6
+        },
+        {
+          "voto": "8",
+          "candidati": 4
+        },
+        {
+          "voto": "9",
+          "candidati": 4
+        },
+        {
+          "voto": "10",
+          "candidati": 4
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2017,
+      "problema": 3,
+      "fonte_file": "2017.xlsx",
+      "record_fonte": 139,
+      "punteggi_documentati": 139,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "4",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 16
+        },
+        {
+          "voto": "1",
+          "candidati": 20
+        },
+        {
+          "voto": "2",
+          "candidati": 16
+        },
+        {
+          "voto": "3",
+          "candidati": 14
+        },
+        {
+          "voto": "4",
+          "candidati": 11
+        },
+        {
+          "voto": "5",
+          "candidati": 15
+        },
+        {
+          "voto": "6",
+          "candidati": 6
+        },
+        {
+          "voto": "7",
+          "candidati": 11
+        },
+        {
+          "voto": "8",
+          "candidati": 9
+        },
+        {
+          "voto": "9",
+          "candidati": 13
+        },
+        {
+          "voto": "10",
+          "candidati": 8
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2018,
+      "problema": 1,
+      "fonte_file": "2018.xls",
+      "record_fonte": 36,
+      "punteggi_documentati": 36,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "punteggi /30 per esercizio",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": 30,
+      "minimo_osservato": "0",
+      "massimo_osservato": "30",
+      "mediana": "14.5",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 1
+        },
+        {
+          "voto": "2",
+          "candidati": 3
+        },
+        {
+          "voto": "5",
+          "candidati": 3
+        },
+        {
+          "voto": "9",
+          "candidati": 6
+        },
+        {
+          "voto": "10",
+          "candidati": 3
+        },
+        {
+          "voto": "12",
+          "candidati": 1
+        },
+        {
+          "voto": "14",
+          "candidati": 1
+        },
+        {
+          "voto": "15",
+          "candidati": 3
+        },
+        {
+          "voto": "18",
+          "candidati": 3
+        },
+        {
+          "voto": "20",
+          "candidati": 2
+        },
+        {
+          "voto": "22",
+          "candidati": 1
+        },
+        {
+          "voto": "25",
+          "candidati": 2
+        },
+        {
+          "voto": "28",
+          "candidati": 6
+        },
+        {
+          "voto": "30",
+          "candidati": 1
+        }
+      ],
+      "avvisi": [
+        "Scala in trentesimi; non confrontare direttamente con i problemi in decimi."
+      ]
+    },
+    {
+      "anno": 2018,
+      "problema": 2,
+      "fonte_file": "2018.xls",
+      "record_fonte": 36,
+      "punteggi_documentati": 36,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "punteggi /30 per esercizio",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": 30,
+      "minimo_osservato": "0",
+      "massimo_osservato": "30",
+      "mediana": "17",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 10
+        },
+        {
+          "voto": "4",
+          "candidati": 1
+        },
+        {
+          "voto": "7",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 1
+        },
+        {
+          "voto": "14",
+          "candidati": 3
+        },
+        {
+          "voto": "17",
+          "candidati": 7
+        },
+        {
+          "voto": "20",
+          "candidati": 4
+        },
+        {
+          "voto": "24",
+          "candidati": 1
+        },
+        {
+          "voto": "27",
+          "candidati": 5
+        },
+        {
+          "voto": "30",
+          "candidati": 3
+        }
+      ],
+      "avvisi": [
+        "Scala in trentesimi; non confrontare direttamente con i problemi in decimi."
+      ]
+    },
+    {
+      "anno": 2018,
+      "problema": 3,
+      "fonte_file": "2018.xls",
+      "record_fonte": 36,
+      "punteggi_documentati": 36,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "punteggi /30 per esercizio",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": 30,
+      "minimo_osservato": "0",
+      "massimo_osservato": "30",
+      "mediana": "8",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 8
+        },
+        {
+          "voto": "4",
+          "candidati": 7
+        },
+        {
+          "voto": "8",
+          "candidati": 8
+        },
+        {
+          "voto": "15",
+          "candidati": 7
+        },
+        {
+          "voto": "19",
+          "candidati": 4
+        },
+        {
+          "voto": "23",
+          "candidati": 1
+        },
+        {
+          "voto": "30",
+          "candidati": 1
+        }
+      ],
+      "avvisi": [
+        "Scala in trentesimi; non confrontare direttamente con i problemi in decimi."
+      ]
+    },
+    {
+      "anno": 2019,
+      "problema": 1,
+      "fonte_file": "2019.xlsx",
+      "record_fonte": 35,
+      "punteggi_documentati": 35,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "8",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 5
+        },
+        {
+          "voto": "1.3333333333",
+          "candidati": 1
+        },
+        {
+          "voto": "3",
+          "candidati": 1
+        },
+        {
+          "voto": "3.3333333333",
+          "candidati": 1
+        },
+        {
+          "voto": "4",
+          "candidati": 1
+        },
+        {
+          "voto": "5",
+          "candidati": 3
+        },
+        {
+          "voto": "5.3333333333",
+          "candidati": 1
+        },
+        {
+          "voto": "6.6666666667",
+          "candidati": 1
+        },
+        {
+          "voto": "7",
+          "candidati": 1
+        },
+        {
+          "voto": "7.3333333333",
+          "candidati": 1
+        },
+        {
+          "voto": "7.6666666667",
+          "candidati": 1
+        },
+        {
+          "voto": "8",
+          "candidati": 2
+        },
+        {
+          "voto": "8.3333333333",
+          "candidati": 2
+        },
+        {
+          "voto": "9",
+          "candidati": 5
+        },
+        {
+          "voto": "10",
+          "candidati": 9
+        }
+      ],
+      "avvisi": [
+        "Punteggi periodici decimali ricavati dalla fonte: raggruppati a 10 cifre decimali durante la ricognizione."
+      ]
+    },
+    {
+      "anno": 2019,
+      "problema": 2,
+      "fonte_file": "2019.xlsx",
+      "record_fonte": 35,
+      "punteggi_documentati": 35,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "3",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 11
+        },
+        {
+          "voto": "1",
+          "candidati": 1
+        },
+        {
+          "voto": "2",
+          "candidati": 3
+        },
+        {
+          "voto": "3",
+          "candidati": 10
+        },
+        {
+          "voto": "5",
+          "candidati": 1
+        },
+        {
+          "voto": "6",
+          "candidati": 2
+        },
+        {
+          "voto": "7",
+          "candidati": 1
+        },
+        {
+          "voto": "8",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 5
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2019,
+      "problema": 3,
+      "fonte_file": "2019.xlsx",
+      "record_fonte": 35,
+      "punteggi_documentati": 35,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "9",
+      "mediana": "3",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 4
+        },
+        {
+          "voto": "1",
+          "candidati": 7
+        },
+        {
+          "voto": "1.5",
+          "candidati": 1
+        },
+        {
+          "voto": "2",
+          "candidati": 1
+        },
+        {
+          "voto": "2.5",
+          "candidati": 2
+        },
+        {
+          "voto": "3",
+          "candidati": 4
+        },
+        {
+          "voto": "3.5",
+          "candidati": 5
+        },
+        {
+          "voto": "4",
+          "candidati": 2
+        },
+        {
+          "voto": "4.5",
+          "candidati": 2
+        },
+        {
+          "voto": "6",
+          "candidati": 2
+        },
+        {
+          "voto": "7",
+          "candidati": 1
+        },
+        {
+          "voto": "8",
+          "candidati": 3
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2020,
+      "problema": 1,
+      "fonte_file": "2020.xlsx",
+      "record_fonte": 101,
+      "punteggi_documentati": 101,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "2",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 46
+        },
+        {
+          "voto": "1",
+          "candidati": 4
+        },
+        {
+          "voto": "2",
+          "candidati": 7
+        },
+        {
+          "voto": "3",
+          "candidati": 2
+        },
+        {
+          "voto": "4",
+          "candidati": 8
+        },
+        {
+          "voto": "5",
+          "candidati": 3
+        },
+        {
+          "voto": "6",
+          "candidati": 6
+        },
+        {
+          "voto": "7",
+          "candidati": 1
+        },
+        {
+          "voto": "8",
+          "candidati": 15
+        },
+        {
+          "voto": "9",
+          "candidati": 4
+        },
+        {
+          "voto": "10",
+          "candidati": 5
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2020,
+      "problema": 2,
+      "fonte_file": "2020.xlsx",
+      "record_fonte": 101,
+      "punteggi_documentati": 101,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "1",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 39
+        },
+        {
+          "voto": "1",
+          "candidati": 25
+        },
+        {
+          "voto": "1.5",
+          "candidati": 5
+        },
+        {
+          "voto": "2",
+          "candidati": 11
+        },
+        {
+          "voto": "2.5",
+          "candidati": 1
+        },
+        {
+          "voto": "3",
+          "candidati": 1
+        },
+        {
+          "voto": "3.5",
+          "candidati": 2
+        },
+        {
+          "voto": "4",
+          "candidati": 1
+        },
+        {
+          "voto": "4.5",
+          "candidati": 1
+        },
+        {
+          "voto": "5",
+          "candidati": 3
+        },
+        {
+          "voto": "5.5",
+          "candidati": 2
+        },
+        {
+          "voto": "6",
+          "candidati": 2
+        },
+        {
+          "voto": "7",
+          "candidati": 2
+        },
+        {
+          "voto": "9",
+          "candidati": 3
+        },
+        {
+          "voto": "10",
+          "candidati": 3
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2020,
+      "problema": 3,
+      "fonte_file": "2020.xlsx",
+      "record_fonte": 101,
+      "punteggi_documentati": 101,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "9",
+      "mediana": "1",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 36
+        },
+        {
+          "voto": "1",
+          "candidati": 35
+        },
+        {
+          "voto": "2",
+          "candidati": 9
+        },
+        {
+          "voto": "3",
+          "candidati": 6
+        },
+        {
+          "voto": "4",
+          "candidati": 3
+        },
+        {
+          "voto": "5",
+          "candidati": 4
+        },
+        {
+          "voto": "6",
+          "candidati": 2
+        },
+        {
+          "voto": "7",
+          "candidati": 5
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2021,
+      "problema": 1,
+      "fonte_file": "2021.xlsx",
+      "record_fonte": 122,
+      "punteggi_documentati": 103,
+      "punteggi_mancanti": 19,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "5",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 2
+        },
+        {
+          "voto": "1",
+          "candidati": 5
+        },
+        {
+          "voto": "2",
+          "candidati": 5
+        },
+        {
+          "voto": "3",
+          "candidati": 6
+        },
+        {
+          "voto": "4",
+          "candidati": 11
+        },
+        {
+          "voto": "5",
+          "candidati": 32
+        },
+        {
+          "voto": "6",
+          "candidati": 1
+        },
+        {
+          "voto": "6.5",
+          "candidati": 4
+        },
+        {
+          "voto": "7",
+          "candidati": 2
+        },
+        {
+          "voto": "8",
+          "candidati": 6
+        },
+        {
+          "voto": "9",
+          "candidati": 25
+        },
+        {
+          "voto": "10",
+          "candidati": 4
+        }
+      ],
+      "avvisi": [
+        "Punteggi mancanti nella fonte: non considerarli zeri."
+      ]
+    },
+    {
+      "anno": 2021,
+      "problema": 2,
+      "fonte_file": "2021.xlsx",
+      "record_fonte": 122,
+      "punteggi_documentati": 101,
+      "punteggi_mancanti": 21,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "12",
+      "mediana": "8",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 3
+        },
+        {
+          "voto": "3",
+          "candidati": 1
+        },
+        {
+          "voto": "4",
+          "candidati": 20
+        },
+        {
+          "voto": "5",
+          "candidati": 3
+        },
+        {
+          "voto": "6",
+          "candidati": 4
+        },
+        {
+          "voto": "7",
+          "candidati": 7
+        },
+        {
+          "voto": "8",
+          "candidati": 32
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 4
+        },
+        {
+          "voto": "11",
+          "candidati": 3
+        },
+        {
+          "voto": "12",
+          "candidati": 23
+        }
+      ],
+      "avvisi": [
+        "Punteggi mancanti nella fonte: non considerarli zeri."
+      ]
+    },
+    {
+      "anno": 2021,
+      "problema": 3,
+      "fonte_file": "2021.xlsx",
+      "record_fonte": 122,
+      "punteggi_documentati": 103,
+      "punteggi_mancanti": 19,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "12",
+      "mediana": "1.5",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 25
+        },
+        {
+          "voto": "1",
+          "candidati": 26
+        },
+        {
+          "voto": "1.5",
+          "candidati": 3
+        },
+        {
+          "voto": "2",
+          "candidati": 6
+        },
+        {
+          "voto": "2.5",
+          "candidati": 8
+        },
+        {
+          "voto": "3",
+          "candidati": 1
+        },
+        {
+          "voto": "4",
+          "candidati": 8
+        },
+        {
+          "voto": "5",
+          "candidati": 4
+        },
+        {
+          "voto": "6",
+          "candidati": 4
+        },
+        {
+          "voto": "6.5",
+          "candidati": 3
+        },
+        {
+          "voto": "7",
+          "candidati": 2
+        },
+        {
+          "voto": "7.5",
+          "candidati": 2
+        },
+        {
+          "voto": "8",
+          "candidati": 3
+        },
+        {
+          "voto": "10",
+          "candidati": 2
+        },
+        {
+          "voto": "11",
+          "candidati": 2
+        },
+        {
+          "voto": "12",
+          "candidati": 4
+        }
+      ],
+      "avvisi": [
+        "Punteggi mancanti nella fonte: non considerarli zeri."
+      ]
+    },
+    {
+      "anno": 2022,
+      "problema": 1,
+      "fonte_file": "2022.xlsx",
+      "record_fonte": 93,
+      "punteggi_documentati": 93,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "0",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 48
+        },
+        {
+          "voto": "1",
+          "candidati": 3
+        },
+        {
+          "voto": "2",
+          "candidati": 6
+        },
+        {
+          "voto": "3",
+          "candidati": 3
+        },
+        {
+          "voto": "4",
+          "candidati": 15
+        },
+        {
+          "voto": "5",
+          "candidati": 3
+        },
+        {
+          "voto": "6",
+          "candidati": 3
+        },
+        {
+          "voto": "7",
+          "candidati": 5
+        },
+        {
+          "voto": "8",
+          "candidati": 1
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 5
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2022,
+      "problema": 2,
+      "fonte_file": "2022.xlsx",
+      "record_fonte": 93,
+      "punteggi_documentati": 92,
+      "punteggi_mancanti": 1,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "9.5",
+      "mediana": "2",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 21
+        },
+        {
+          "voto": "0.5",
+          "candidati": 3
+        },
+        {
+          "voto": "1",
+          "candidati": 8
+        },
+        {
+          "voto": "1.5",
+          "candidati": 10
+        },
+        {
+          "voto": "2",
+          "candidati": 10
+        },
+        {
+          "voto": "2.5",
+          "candidati": 4
+        },
+        {
+          "voto": "3",
+          "candidati": 9
+        },
+        {
+          "voto": "3.5",
+          "candidati": 4
+        },
+        {
+          "voto": "4",
+          "candidati": 2
+        },
+        {
+          "voto": "4.5",
+          "candidati": 3
+        },
+        {
+          "voto": "5",
+          "candidati": 3
+        },
+        {
+          "voto": "5.5",
+          "candidati": 2
+        },
+        {
+          "voto": "6",
+          "candidati": 3
+        },
+        {
+          "voto": "6.5",
+          "candidati": 1
+        },
+        {
+          "voto": "7",
+          "candidati": 3
+        },
+        {
+          "voto": "7.5",
+          "candidati": 2
+        },
+        {
+          "voto": "8",
+          "candidati": 1
+        },
+        {
+          "voto": "9.5",
+          "candidati": 3
+        }
+      ],
+      "avvisi": [
+        "Punteggi mancanti nella fonte: non considerarli zeri."
+      ]
+    },
+    {
+      "anno": 2022,
+      "problema": 3,
+      "fonte_file": "2022.xlsx",
+      "record_fonte": 93,
+      "punteggi_documentati": 93,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "9.5",
+      "mediana": "4.5",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 9
+        },
+        {
+          "voto": "0.5",
+          "candidati": 12
+        },
+        {
+          "voto": "1",
+          "candidati": 2
+        },
+        {
+          "voto": "1.5",
+          "candidati": 1
+        },
+        {
+          "voto": "2",
+          "candidati": 5
+        },
+        {
+          "voto": "3",
+          "candidati": 2
+        },
+        {
+          "voto": "3.5",
+          "candidati": 7
+        },
+        {
+          "voto": "4",
+          "candidati": 5
+        },
+        {
+          "voto": "4.5",
+          "candidati": 16
+        },
+        {
+          "voto": "5",
+          "candidati": 6
+        },
+        {
+          "voto": "5.5",
+          "candidati": 5
+        },
+        {
+          "voto": "6",
+          "candidati": 5
+        },
+        {
+          "voto": "7",
+          "candidati": 4
+        },
+        {
+          "voto": "7.5",
+          "candidati": 4
+        },
+        {
+          "voto": "8",
+          "candidati": 1
+        },
+        {
+          "voto": "8.5",
+          "candidati": 2
+        },
+        {
+          "voto": "9",
+          "candidati": 3
+        },
+        {
+          "voto": "9.5",
+          "candidati": 4
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2023,
+      "problema": 1,
+      "fonte_file": "2023.xlsx",
+      "record_fonte": 107,
+      "punteggi_documentati": 107,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "4.2",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 5
+        },
+        {
+          "voto": "1",
+          "candidati": 14
+        },
+        {
+          "voto": "1.4",
+          "candidati": 1
+        },
+        {
+          "voto": "1.8",
+          "candidati": 2
+        },
+        {
+          "voto": "2",
+          "candidati": 3
+        },
+        {
+          "voto": "2.2",
+          "candidati": 1
+        },
+        {
+          "voto": "2.6",
+          "candidati": 10
+        },
+        {
+          "voto": "2.8",
+          "candidati": 1
+        },
+        {
+          "voto": "3",
+          "candidati": 5
+        },
+        {
+          "voto": "3.5",
+          "candidati": 2
+        },
+        {
+          "voto": "3.6",
+          "candidati": 1
+        },
+        {
+          "voto": "3.8",
+          "candidati": 2
+        },
+        {
+          "voto": "4",
+          "candidati": 2
+        },
+        {
+          "voto": "4.2",
+          "candidati": 6
+        },
+        {
+          "voto": "4.5",
+          "candidati": 2
+        },
+        {
+          "voto": "4.6",
+          "candidati": 1
+        },
+        {
+          "voto": "5",
+          "candidati": 3
+        },
+        {
+          "voto": "5.1",
+          "candidati": 2
+        },
+        {
+          "voto": "5.2",
+          "candidati": 4
+        },
+        {
+          "voto": "5.8",
+          "candidati": 1
+        },
+        {
+          "voto": "6",
+          "candidati": 2
+        },
+        {
+          "voto": "6.1",
+          "candidati": 4
+        },
+        {
+          "voto": "6.4",
+          "candidati": 1
+        },
+        {
+          "voto": "6.5",
+          "candidati": 2
+        },
+        {
+          "voto": "6.9",
+          "candidati": 1
+        },
+        {
+          "voto": "7",
+          "candidati": 1
+        },
+        {
+          "voto": "7.3",
+          "candidati": 5
+        },
+        {
+          "voto": "7.5",
+          "candidati": 3
+        },
+        {
+          "voto": "7.7",
+          "candidati": 3
+        },
+        {
+          "voto": "8",
+          "candidati": 1
+        },
+        {
+          "voto": "8.2",
+          "candidati": 2
+        },
+        {
+          "voto": "8.4",
+          "candidati": 3
+        },
+        {
+          "voto": "8.5",
+          "candidati": 4
+        },
+        {
+          "voto": "8.8",
+          "candidati": 1
+        },
+        {
+          "voto": "9.5",
+          "candidati": 1
+        },
+        {
+          "voto": "9.6",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 4
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2023,
+      "problema": 2,
+      "fonte_file": "2023.xlsx",
+      "record_fonte": 107,
+      "punteggi_documentati": 107,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "4.8",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 8
+        },
+        {
+          "voto": "0.2",
+          "candidati": 3
+        },
+        {
+          "voto": "0.6",
+          "candidati": 4
+        },
+        {
+          "voto": "0.8",
+          "candidati": 1
+        },
+        {
+          "voto": "1",
+          "candidati": 2
+        },
+        {
+          "voto": "1.2",
+          "candidati": 1
+        },
+        {
+          "voto": "1.6",
+          "candidati": 2
+        },
+        {
+          "voto": "1.8",
+          "candidati": 1
+        },
+        {
+          "voto": "2",
+          "candidati": 8
+        },
+        {
+          "voto": "2.4",
+          "candidati": 2
+        },
+        {
+          "voto": "2.6",
+          "candidati": 1
+        },
+        {
+          "voto": "2.8",
+          "candidati": 3
+        },
+        {
+          "voto": "3",
+          "candidati": 3
+        },
+        {
+          "voto": "4",
+          "candidati": 3
+        },
+        {
+          "voto": "4.2",
+          "candidati": 1
+        },
+        {
+          "voto": "4.4",
+          "candidati": 2
+        },
+        {
+          "voto": "4.6",
+          "candidati": 2
+        },
+        {
+          "voto": "4.8",
+          "candidati": 7
+        },
+        {
+          "voto": "5.2",
+          "candidati": 6
+        },
+        {
+          "voto": "5.6",
+          "candidati": 1
+        },
+        {
+          "voto": "6",
+          "candidati": 4
+        },
+        {
+          "voto": "6.4",
+          "candidati": 5
+        },
+        {
+          "voto": "6.6",
+          "candidati": 1
+        },
+        {
+          "voto": "6.8",
+          "candidati": 3
+        },
+        {
+          "voto": "7",
+          "candidati": 2
+        },
+        {
+          "voto": "7.2",
+          "candidati": 6
+        },
+        {
+          "voto": "7.6",
+          "candidati": 2
+        },
+        {
+          "voto": "7.8",
+          "candidati": 2
+        },
+        {
+          "voto": "8",
+          "candidati": 3
+        },
+        {
+          "voto": "8.4",
+          "candidati": 4
+        },
+        {
+          "voto": "8.6",
+          "candidati": 2
+        },
+        {
+          "voto": "8.8",
+          "candidati": 1
+        },
+        {
+          "voto": "9.2",
+          "candidati": 2
+        },
+        {
+          "voto": "10",
+          "candidati": 9
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2023,
+      "problema": 3,
+      "fonte_file": "2023.xlsx",
+      "record_fonte": 107,
+      "punteggi_documentati": 107,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "4",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 8
+        },
+        {
+          "voto": "0.5",
+          "candidati": 1
+        },
+        {
+          "voto": "1",
+          "candidati": 4
+        },
+        {
+          "voto": "2",
+          "candidati": 8
+        },
+        {
+          "voto": "3",
+          "candidati": 21
+        },
+        {
+          "voto": "3.5",
+          "candidati": 8
+        },
+        {
+          "voto": "4",
+          "candidati": 13
+        },
+        {
+          "voto": "4.5",
+          "candidati": 6
+        },
+        {
+          "voto": "5",
+          "candidati": 16
+        },
+        {
+          "voto": "5.5",
+          "candidati": 2
+        },
+        {
+          "voto": "6",
+          "candidati": 9
+        },
+        {
+          "voto": "6.5",
+          "candidati": 1
+        },
+        {
+          "voto": "7",
+          "candidati": 2
+        },
+        {
+          "voto": "7.5",
+          "candidati": 1
+        },
+        {
+          "voto": "8",
+          "candidati": 2
+        },
+        {
+          "voto": "8.5",
+          "candidati": 2
+        },
+        {
+          "voto": "9.5",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 2
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2024,
+      "problema": 1,
+      "fonte_file": "2024.xlsx",
+      "record_fonte": 102,
+      "punteggi_documentati": 102,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "punteggi /30 per esercizio",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": 30,
+      "minimo_osservato": "0",
+      "massimo_osservato": "30",
+      "mediana": "10",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 20
+        },
+        {
+          "voto": "1",
+          "candidati": 4
+        },
+        {
+          "voto": "2",
+          "candidati": 9
+        },
+        {
+          "voto": "3",
+          "candidati": 4
+        },
+        {
+          "voto": "4",
+          "candidati": 3
+        },
+        {
+          "voto": "5",
+          "candidati": 1
+        },
+        {
+          "voto": "6",
+          "candidati": 2
+        },
+        {
+          "voto": "7",
+          "candidati": 1
+        },
+        {
+          "voto": "8",
+          "candidati": 1
+        },
+        {
+          "voto": "9",
+          "candidati": 4
+        },
+        {
+          "voto": "10",
+          "candidati": 3
+        },
+        {
+          "voto": "11",
+          "candidati": 1
+        },
+        {
+          "voto": "12",
+          "candidati": 1
+        },
+        {
+          "voto": "13",
+          "candidati": 2
+        },
+        {
+          "voto": "14",
+          "candidati": 2
+        },
+        {
+          "voto": "15",
+          "candidati": 3
+        },
+        {
+          "voto": "16",
+          "candidati": 3
+        },
+        {
+          "voto": "17",
+          "candidati": 1
+        },
+        {
+          "voto": "18",
+          "candidati": 4
+        },
+        {
+          "voto": "20",
+          "candidati": 8
+        },
+        {
+          "voto": "21",
+          "candidati": 3
+        },
+        {
+          "voto": "22",
+          "candidati": 8
+        },
+        {
+          "voto": "23",
+          "candidati": 5
+        },
+        {
+          "voto": "24",
+          "candidati": 1
+        },
+        {
+          "voto": "25",
+          "candidati": 4
+        },
+        {
+          "voto": "28",
+          "candidati": 1
+        },
+        {
+          "voto": "30",
+          "candidati": 3
+        }
+      ],
+      "avvisi": [
+        "Scala in trentesimi; altri problemi della stessa annata hanno scala differente."
+      ]
+    },
+    {
+      "anno": 2024,
+      "problema": 2,
+      "fonte_file": "2024.xlsx",
+      "record_fonte": 102,
+      "punteggi_documentati": 102,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "3.8",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 27
+        },
+        {
+          "voto": "0.9",
+          "candidati": 1
+        },
+        {
+          "voto": "1.2",
+          "candidati": 2
+        },
+        {
+          "voto": "1.3",
+          "candidati": 1
+        },
+        {
+          "voto": "1.5",
+          "candidati": 2
+        },
+        {
+          "voto": "1.9",
+          "candidati": 2
+        },
+        {
+          "voto": "2.1",
+          "candidati": 3
+        },
+        {
+          "voto": "2.3",
+          "candidati": 1
+        },
+        {
+          "voto": "2.4",
+          "candidati": 1
+        },
+        {
+          "voto": "2.5",
+          "candidati": 1
+        },
+        {
+          "voto": "2.6",
+          "candidati": 1
+        },
+        {
+          "voto": "3",
+          "candidati": 8
+        },
+        {
+          "voto": "3.8",
+          "candidati": 5
+        },
+        {
+          "voto": "4.1",
+          "candidati": 1
+        },
+        {
+          "voto": "4.2",
+          "candidati": 1
+        },
+        {
+          "voto": "4.6",
+          "candidati": 1
+        },
+        {
+          "voto": "4.7",
+          "candidati": 1
+        },
+        {
+          "voto": "4.8",
+          "candidati": 2
+        },
+        {
+          "voto": "5",
+          "candidati": 5
+        },
+        {
+          "voto": "5.2",
+          "candidati": 2
+        },
+        {
+          "voto": "5.4",
+          "candidati": 7
+        },
+        {
+          "voto": "5.6",
+          "candidati": 1
+        },
+        {
+          "voto": "5.8",
+          "candidati": 3
+        },
+        {
+          "voto": "6.2",
+          "candidati": 9
+        },
+        {
+          "voto": "6.3",
+          "candidati": 1
+        },
+        {
+          "voto": "7.2",
+          "candidati": 3
+        },
+        {
+          "voto": "7.3",
+          "candidati": 1
+        },
+        {
+          "voto": "7.6",
+          "candidati": 1
+        },
+        {
+          "voto": "8",
+          "candidati": 4
+        },
+        {
+          "voto": "9",
+          "candidati": 2
+        },
+        {
+          "voto": "10",
+          "candidati": 2
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2024,
+      "problema": 3,
+      "fonte_file": "2024.xlsx",
+      "record_fonte": 102,
+      "punteggi_documentati": 102,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "6",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 24
+        },
+        {
+          "voto": "1",
+          "candidati": 1
+        },
+        {
+          "voto": "2",
+          "candidati": 1
+        },
+        {
+          "voto": "2.5",
+          "candidati": 1
+        },
+        {
+          "voto": "3",
+          "candidati": 10
+        },
+        {
+          "voto": "3.5",
+          "candidati": 1
+        },
+        {
+          "voto": "4",
+          "candidati": 2
+        },
+        {
+          "voto": "4.5",
+          "candidati": 2
+        },
+        {
+          "voto": "5",
+          "candidati": 3
+        },
+        {
+          "voto": "5.5",
+          "candidati": 2
+        },
+        {
+          "voto": "6",
+          "candidati": 13
+        },
+        {
+          "voto": "6.5",
+          "candidati": 3
+        },
+        {
+          "voto": "7",
+          "candidati": 4
+        },
+        {
+          "voto": "7.5",
+          "candidati": 2
+        },
+        {
+          "voto": "8",
+          "candidati": 16
+        },
+        {
+          "voto": "8.5",
+          "candidati": 8
+        },
+        {
+          "voto": "9",
+          "candidati": 7
+        },
+        {
+          "voto": "10",
+          "candidati": 2
+        }
+      ],
+      "avvisi": []
+    },
+    {
+      "anno": 2025,
+      "problema": 1,
+      "fonte_file": "2025.xlsx",
+      "record_fonte": 110,
+      "punteggi_documentati": 110,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "6.67",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 3
+        },
+        {
+          "voto": "2",
+          "candidati": 1
+        },
+        {
+          "voto": "3.33",
+          "candidati": 31
+        },
+        {
+          "voto": "4",
+          "candidati": 3
+        },
+        {
+          "voto": "4.67",
+          "candidati": 1
+        },
+        {
+          "voto": "5",
+          "candidati": 2
+        },
+        {
+          "voto": "5.33",
+          "candidati": 1
+        },
+        {
+          "voto": "5.67",
+          "candidati": 2
+        },
+        {
+          "voto": "6.33",
+          "candidati": 1
+        },
+        {
+          "voto": "6.67",
+          "candidati": 12
+        },
+        {
+          "voto": "7.33",
+          "candidati": 1
+        },
+        {
+          "voto": "7.67",
+          "candidati": 4
+        },
+        {
+          "voto": "8.33",
+          "candidati": 3
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        },
+        {
+          "voto": "9.67",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 43
+        }
+      ],
+      "avvisi": [
+        "Fonte con arrotondamenti rispetto a precedenti tabelloni; controllare eventuali differenze prima di confronti incrociati."
+      ]
+    },
+    {
+      "anno": 2025,
+      "problema": 2,
+      "fonte_file": "2025.xlsx",
+      "record_fonte": 110,
+      "punteggi_documentati": 110,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "4.7",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 6
+        },
+        {
+          "voto": "1",
+          "candidati": 2
+        },
+        {
+          "voto": "1.2",
+          "candidati": 1
+        },
+        {
+          "voto": "1.4",
+          "candidati": 3
+        },
+        {
+          "voto": "1.6",
+          "candidati": 3
+        },
+        {
+          "voto": "2",
+          "candidati": 25
+        },
+        {
+          "voto": "2.4",
+          "candidati": 1
+        },
+        {
+          "voto": "2.8",
+          "candidati": 1
+        },
+        {
+          "voto": "3.2",
+          "candidati": 3
+        },
+        {
+          "voto": "3.6",
+          "candidati": 3
+        },
+        {
+          "voto": "4",
+          "candidati": 4
+        },
+        {
+          "voto": "4.4",
+          "candidati": 2
+        },
+        {
+          "voto": "4.6",
+          "candidati": 1
+        },
+        {
+          "voto": "4.8",
+          "candidati": 2
+        },
+        {
+          "voto": "5",
+          "candidati": 1
+        },
+        {
+          "voto": "5.2",
+          "candidati": 4
+        },
+        {
+          "voto": "5.6",
+          "candidati": 3
+        },
+        {
+          "voto": "6",
+          "candidati": 22
+        },
+        {
+          "voto": "7.2",
+          "candidati": 2
+        },
+        {
+          "voto": "7.6",
+          "candidati": 2
+        },
+        {
+          "voto": "8",
+          "candidati": 6
+        },
+        {
+          "voto": "8.2",
+          "candidati": 1
+        },
+        {
+          "voto": "8.4",
+          "candidati": 1
+        },
+        {
+          "voto": "8.8",
+          "candidati": 3
+        },
+        {
+          "voto": "9.2",
+          "candidati": 3
+        },
+        {
+          "voto": "10",
+          "candidati": 5
+        }
+      ],
+      "avvisi": [
+        "Fonte con arrotondamenti rispetto a precedenti tabelloni; controllare eventuali differenze prima di confronti incrociati."
+      ]
+    },
+    {
+      "anno": 2025,
+      "problema": 3,
+      "fonte_file": "2025.xlsx",
+      "record_fonte": 110,
+      "punteggi_documentati": 109,
+      "punteggi_mancanti": 1,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "valori originali, massimo teorico non certificato dal solo dato",
+      "scala_attestata_dal_foglio": false,
+      "massimo_teorico_documentato": null,
+      "minimo_osservato": "0",
+      "massimo_osservato": "10",
+      "mediana": "2",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 35
+        },
+        {
+          "voto": "1",
+          "candidati": 5
+        },
+        {
+          "voto": "1.5",
+          "candidati": 4
+        },
+        {
+          "voto": "2",
+          "candidati": 24
+        },
+        {
+          "voto": "2.5",
+          "candidati": 2
+        },
+        {
+          "voto": "3",
+          "candidati": 5
+        },
+        {
+          "voto": "3.5",
+          "candidati": 3
+        },
+        {
+          "voto": "4",
+          "candidati": 5
+        },
+        {
+          "voto": "4.5",
+          "candidati": 3
+        },
+        {
+          "voto": "5",
+          "candidati": 6
+        },
+        {
+          "voto": "5.5",
+          "candidati": 2
+        },
+        {
+          "voto": "6",
+          "candidati": 2
+        },
+        {
+          "voto": "6.5",
+          "candidati": 3
+        },
+        {
+          "voto": "7",
+          "candidati": 5
+        },
+        {
+          "voto": "8",
+          "candidati": 3
+        },
+        {
+          "voto": "9",
+          "candidati": 1
+        },
+        {
+          "voto": "10",
+          "candidati": 1
+        }
+      ],
+      "avvisi": [
+        "Punteggi mancanti nella fonte: non considerarli zeri.",
+        "Fonte con arrotondamenti rispetto a precedenti tabelloni; controllare eventuali differenze prima di confronti incrociati."
+      ]
+    },
+    {
+      "anno": 2026,
+      "problema": 1,
+      "fonte_file": "2026.xlsx",
+      "record_fonte": 105,
+      "punteggi_documentati": 105,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "punteggi /30 per esercizio",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": 30,
+      "minimo_osservato": "0",
+      "massimo_osservato": "30",
+      "mediana": "9",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 12
+        },
+        {
+          "voto": "2",
+          "candidati": 3
+        },
+        {
+          "voto": "3",
+          "candidati": 10
+        },
+        {
+          "voto": "4",
+          "candidati": 2
+        },
+        {
+          "voto": "5",
+          "candidati": 4
+        },
+        {
+          "voto": "6",
+          "candidati": 7
+        },
+        {
+          "voto": "7",
+          "candidati": 6
+        },
+        {
+          "voto": "8",
+          "candidati": 2
+        },
+        {
+          "voto": "9",
+          "candidati": 7
+        },
+        {
+          "voto": "10",
+          "candidati": 3
+        },
+        {
+          "voto": "11",
+          "candidati": 5
+        },
+        {
+          "voto": "12",
+          "candidati": 3
+        },
+        {
+          "voto": "13",
+          "candidati": 18
+        },
+        {
+          "voto": "14",
+          "candidati": 1
+        },
+        {
+          "voto": "15",
+          "candidati": 9
+        },
+        {
+          "voto": "17",
+          "candidati": 1
+        },
+        {
+          "voto": "18",
+          "candidati": 3
+        },
+        {
+          "voto": "19",
+          "candidati": 1
+        },
+        {
+          "voto": "20",
+          "candidati": 1
+        },
+        {
+          "voto": "21",
+          "candidati": 1
+        },
+        {
+          "voto": "23",
+          "candidati": 1
+        },
+        {
+          "voto": "24",
+          "candidati": 1
+        },
+        {
+          "voto": "26",
+          "candidati": 1
+        },
+        {
+          "voto": "27",
+          "candidati": 1
+        },
+        {
+          "voto": "30",
+          "candidati": 2
+        }
+      ],
+      "avvisi": [
+        "Punteggi per problema in trentesimi; il totale usa un diverso sistema di aggregazione."
+      ]
+    },
+    {
+      "anno": 2026,
+      "problema": 2,
+      "fonte_file": "2026.xlsx",
+      "record_fonte": 105,
+      "punteggi_documentati": 105,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "punteggi /30 per esercizio",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": 30,
+      "minimo_osservato": "0",
+      "massimo_osservato": "30",
+      "mediana": "15",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 3
+        },
+        {
+          "voto": "3",
+          "candidati": 3
+        },
+        {
+          "voto": "4",
+          "candidati": 1
+        },
+        {
+          "voto": "5",
+          "candidati": 2
+        },
+        {
+          "voto": "6",
+          "candidati": 16
+        },
+        {
+          "voto": "7",
+          "candidati": 1
+        },
+        {
+          "voto": "8",
+          "candidati": 4
+        },
+        {
+          "voto": "9",
+          "candidati": 7
+        },
+        {
+          "voto": "10",
+          "candidati": 4
+        },
+        {
+          "voto": "11",
+          "candidati": 5
+        },
+        {
+          "voto": "12",
+          "candidati": 2
+        },
+        {
+          "voto": "13",
+          "candidati": 1
+        },
+        {
+          "voto": "14",
+          "candidati": 2
+        },
+        {
+          "voto": "15",
+          "candidati": 6
+        },
+        {
+          "voto": "16",
+          "candidati": 1
+        },
+        {
+          "voto": "17",
+          "candidati": 1
+        },
+        {
+          "voto": "18",
+          "candidati": 4
+        },
+        {
+          "voto": "19",
+          "candidati": 2
+        },
+        {
+          "voto": "20",
+          "candidati": 3
+        },
+        {
+          "voto": "21",
+          "candidati": 2
+        },
+        {
+          "voto": "22",
+          "candidati": 2
+        },
+        {
+          "voto": "23",
+          "candidati": 8
+        },
+        {
+          "voto": "25",
+          "candidati": 1
+        },
+        {
+          "voto": "26",
+          "candidati": 3
+        },
+        {
+          "voto": "27",
+          "candidati": 2
+        },
+        {
+          "voto": "29",
+          "candidati": 6
+        },
+        {
+          "voto": "30",
+          "candidati": 13
+        }
+      ],
+      "avvisi": [
+        "Punteggi per problema in trentesimi; il totale usa un diverso sistema di aggregazione."
+      ]
+    },
+    {
+      "anno": 2026,
+      "problema": 3,
+      "fonte_file": "2026.xlsx",
+      "record_fonte": 105,
+      "punteggi_documentati": 105,
+      "punteggi_mancanti": 0,
+      "campione_completo_non_certificato": true,
+      "scala_descrizione": "punteggi /30 per esercizio",
+      "scala_attestata_dal_foglio": true,
+      "massimo_teorico_documentato": 30,
+      "minimo_osservato": "0",
+      "massimo_osservato": "30",
+      "mediana": "7.5",
+      "frequenze": [
+        {
+          "voto": "0",
+          "candidati": 7
+        },
+        {
+          "voto": "1.5",
+          "candidati": 4
+        },
+        {
+          "voto": "3",
+          "candidati": 10
+        },
+        {
+          "voto": "4.5",
+          "candidati": 4
+        },
+        {
+          "voto": "6",
+          "candidati": 26
+        },
+        {
+          "voto": "7.5",
+          "candidati": 6
+        },
+        {
+          "voto": "9",
+          "candidati": 3
+        },
+        {
+          "voto": "10.5",
+          "candidati": 5
+        },
+        {
+          "voto": "12",
+          "candidati": 3
+        },
+        {
+          "voto": "13.5",
+          "candidati": 2
+        },
+        {
+          "voto": "15",
+          "candidati": 14
+        },
+        {
+          "voto": "16.5",
+          "candidati": 3
+        },
+        {
+          "voto": "18",
+          "candidati": 2
+        },
+        {
+          "voto": "18.6",
+          "candidati": 1
+        },
+        {
+          "voto": "19.5",
+          "candidati": 1
+        },
+        {
+          "voto": "21",
+          "candidati": 2
+        },
+        {
+          "voto": "22.5",
+          "candidati": 2
+        },
+        {
+          "voto": "23.4",
+          "candidati": 1
+        },
+        {
+          "voto": "24",
+          "candidati": 6
+        },
+        {
+          "voto": "25",
+          "candidati": 1
+        },
+        {
+          "voto": "27",
+          "candidati": 1
+        },
+        {
+          "voto": "30",
+          "candidati": 1
+        }
+      ],
+      "avvisi": [
+        "Punteggi per problema in trentesimi; il totale usa un diverso sistema di aggregazione."
+      ]
+    }
+  ]
+}
