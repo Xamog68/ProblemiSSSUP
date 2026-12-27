@@ -1,0 +1,2837 @@
+{
+  "schema": "sssup-top-convenzionali-1",
+  "data": "2026-12-26",
+  "fonte_originale": "voti2012-2026.zip",
+  "origine_privata_non_inclusa": true,
+  "regola": "S = (1/k) * somma_i (p_i / M_i); tutti i k problemi hanno peso identico.",
+  "criterio_ex_aequo": "Si includono tutti i voti convenzionali uguali alla soglia, a precisione 1e-8.",
+  "campione": "Solo record presenti nella fonte, non necessariamente tutti i concorrenti ufficiali. Mancanti non sono zero.",
+  "massimo": "M_i = denominatore nominale del voto finale del problema, non massimo osservato, non somma dei massimi delle sottodomande.",
+  "riservatezza": "Solo dati aggregati: nessun punteggio o combinazione individuale, nome, ID o graduatoria nominativa.",
+  "anni_senza_classifica": [
+    2015,
+    2016
+  ],
+  "annate": [
+    {
+      "anno": 2012,
+      "problemi": 4,
+      "record_fonte": 50,
+      "completi": 50,
+      "incompleti_esclusi": 0,
+      "massimi_nominali": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "scale_stato": "provvisorio_da_confermare_su_fonte_xls",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 5,
+          "soglia_percentuale": 60.0,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.88,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 1,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 2,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 2,
+              "almeno_quattro_quinti": 2,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.58,
+              "mediana_frazione": 0.4,
+              "anche_top_problema": 2,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 3,
+                "[50%,75%)": 0,
+                "[75%,100%)": 1,
+                "100%": 1
+              }
+            },
+            {
+              "problema": 3,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 2,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.74,
+              "mediana_frazione": 0.7,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 3,
+                "[75%,100%)": 1,
+                "100%": 1
+              }
+            },
+            {
+              "problema": 4,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 4,
+              "almeno_quattro_quinti": 2,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.66,
+              "mediana_frazione": 0.7,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 1,
+                "[25%,50%)": 0,
+                "[50%,75%)": 2,
+                "[75%,100%)": 1,
+                "100%": 1
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 11,
+          "soglia_percentuale": 47.5,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 11,
+              "voto_positivo": 11,
+              "almeno_meta": 11,
+              "almeno_quattro_quinti": 9,
+              "punteggio_pieno": 6,
+              "media_frazione": 0.890909,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 6,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 2,
+                "[75%,100%)": 3,
+                "100%": 6
+              }
+            },
+            {
+              "problema": 2,
+              "n": 11,
+              "voto_positivo": 10,
+              "almeno_meta": 3,
+              "almeno_quattro_quinti": 2,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.445455,
+              "mediana_frazione": 0.3,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 1,
+                "(0,25%)": 0,
+                "[25%,50%)": 7,
+                "[50%,75%)": 1,
+                "[75%,100%)": 1,
+                "100%": 1
+              }
+            },
+            {
+              "problema": 3,
+              "n": 11,
+              "voto_positivo": 11,
+              "almeno_meta": 7,
+              "almeno_quattro_quinti": 2,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.536364,
+              "mediana_frazione": 0.5,
+              "anche_top_problema": 7,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 2,
+                "[25%,50%)": 2,
+                "[50%,75%)": 5,
+                "[75%,100%)": 1,
+                "100%": 1
+              }
+            },
+            {
+              "problema": 4,
+              "n": 11,
+              "voto_positivo": 11,
+              "almeno_meta": 8,
+              "almeno_quattro_quinti": 2,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.527273,
+              "mediana_frazione": 0.5,
+              "anche_top_problema": 8,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 2,
+                "[25%,50%)": 1,
+                "[50%,75%)": 6,
+                "[75%,100%)": 1,
+                "100%": 1
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 21,
+          "soglia_percentuale": 37.5,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 21,
+              "voto_positivo": 19,
+              "almeno_meta": 19,
+              "almeno_quattro_quinti": 17,
+              "punteggio_pieno": 9,
+              "media_frazione": 0.819048,
+              "mediana_frazione": 0.9,
+              "anche_top_problema": 15,
+              "fasce_frazioni": {
+                "zero": 2,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 2,
+                "[75%,100%)": 8,
+                "100%": 9
+              }
+            },
+            {
+              "problema": 2,
+              "n": 21,
+              "voto_positivo": 16,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.37619,
+              "mediana_frazione": 0.3,
+              "anche_top_problema": 14,
+              "fasce_frazioni": {
+                "zero": 5,
+                "(0,25%)": 2,
+                "[25%,50%)": 9,
+                "[50%,75%)": 1,
+                "[75%,100%)": 1,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 3,
+              "n": 21,
+              "voto_positivo": 19,
+              "almeno_meta": 7,
+              "almeno_quattro_quinti": 2,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.380952,
+              "mediana_frazione": 0.3,
+              "anche_top_problema": 12,
+              "fasce_frazioni": {
+                "zero": 2,
+                "(0,25%)": 7,
+                "[25%,50%)": 5,
+                "[50%,75%)": 5,
+                "[75%,100%)": 1,
+                "100%": 1
+              }
+            },
+            {
+              "problema": 4,
+              "n": 21,
+              "voto_positivo": 20,
+              "almeno_meta": 11,
+              "almeno_quattro_quinti": 2,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.438095,
+              "mediana_frazione": 0.5,
+              "anche_top_problema": 17,
+              "fasce_frazioni": {
+                "zero": 1,
+                "(0,25%)": 5,
+                "[25%,50%)": 4,
+                "[50%,75%)": 9,
+                "[75%,100%)": 1,
+                "100%": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "anno": 2013,
+      "problemi": 4,
+      "record_fonte": 72,
+      "completi": 62,
+      "incompleti_esclusi": 10,
+      "massimi_nominali": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "scale_stato": "provvisorio_da_confermare_su_fonte_xls",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 6,
+          "soglia_percentuale": 85.0,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 6,
+              "voto_positivo": 6,
+              "almeno_meta": 6,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 5,
+              "media_frazione": 0.983333,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 1,
+                "100%": 5
+              }
+            },
+            {
+              "problema": 2,
+              "n": 6,
+              "voto_positivo": 6,
+              "almeno_meta": 6,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 5,
+              "media_frazione": 0.975,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 1,
+                "100%": 5
+              }
+            },
+            {
+              "problema": 3,
+              "n": 6,
+              "voto_positivo": 6,
+              "almeno_meta": 4,
+              "almeno_quattro_quinti": 2,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.666667,
+              "mediana_frazione": 0.65,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 2,
+                "[50%,75%)": 2,
+                "[75%,100%)": 1,
+                "100%": 1
+              }
+            },
+            {
+              "problema": 4,
+              "n": 6,
+              "voto_positivo": 6,
+              "almeno_meta": 6,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 6,
+              "media_frazione": 1.0,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 6,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 0,
+                "100%": 6
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 11,
+          "soglia_percentuale": 67.5,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 11,
+              "voto_positivo": 11,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 9,
+              "punteggio_pieno": 7,
+              "media_frazione": 0.881818,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 7,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 1,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 2,
+                "100%": 7
+              }
+            },
+            {
+              "problema": 2,
+              "n": 11,
+              "voto_positivo": 11,
+              "almeno_meta": 9,
+              "almeno_quattro_quinti": 9,
+              "punteggio_pieno": 8,
+              "media_frazione": 0.877273,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 9,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 2,
+                "[50%,75%)": 0,
+                "[75%,100%)": 1,
+                "100%": 8
+              }
+            },
+            {
+              "problema": 3,
+              "n": 11,
+              "voto_positivo": 10,
+              "almeno_meta": 6,
+              "almeno_quattro_quinti": 3,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.518182,
+              "mediana_frazione": 0.5,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 1,
+                "(0,25%)": 1,
+                "[25%,50%)": 3,
+                "[50%,75%)": 3,
+                "[75%,100%)": 2,
+                "100%": 1
+              }
+            },
+            {
+              "problema": 4,
+              "n": 11,
+              "voto_positivo": 11,
+              "almeno_meta": 11,
+              "almeno_quattro_quinti": 11,
+              "punteggio_pieno": 11,
+              "media_frazione": 1.0,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 11,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 0,
+                "100%": 11
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 20,
+          "soglia_percentuale": 55.0,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 17,
+              "almeno_quattro_quinti": 12,
+              "punteggio_pieno": 8,
+              "media_frazione": 0.785,
+              "mediana_frazione": 0.9,
+              "anche_top_problema": 16,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 1,
+                "[25%,50%)": 2,
+                "[50%,75%)": 5,
+                "[75%,100%)": 4,
+                "100%": 8
+              }
+            },
+            {
+              "problema": 2,
+              "n": 20,
+              "voto_positivo": 19,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 9,
+              "punteggio_pieno": 8,
+              "media_frazione": 0.645,
+              "mediana_frazione": 0.475,
+              "anche_top_problema": 18,
+              "fasce_frazioni": {
+                "zero": 1,
+                "(0,25%)": 0,
+                "[25%,50%)": 9,
+                "[50%,75%)": 1,
+                "[75%,100%)": 1,
+                "100%": 8
+              }
+            },
+            {
+              "problema": 3,
+              "n": 20,
+              "voto_positivo": 18,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.47,
+              "mediana_frazione": 0.45,
+              "anche_top_problema": 14,
+              "fasce_frazioni": {
+                "zero": 2,
+                "(0,25%)": 3,
+                "[25%,50%)": 5,
+                "[50%,75%)": 6,
+                "[75%,100%)": 3,
+                "100%": 1
+              }
+            },
+            {
+              "problema": 4,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 20,
+              "almeno_quattro_quinti": 20,
+              "punteggio_pieno": 19,
+              "media_frazione": 0.99,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 19,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 1,
+                "100%": 19
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "anno": 2014,
+      "problemi": 3,
+      "record_fonte": 34,
+      "completi": 34,
+      "incompleti_esclusi": 0,
+      "massimi_nominali": [
+        10,
+        10,
+        10
+      ],
+      "scale_stato": "provvisorio_da_confermare_su_fonte_xls",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 5,
+          "soglia_percentuale": 73.333333,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 4,
+              "media_frazione": 0.98,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 4,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 1,
+                "100%": 4
+              }
+            },
+            {
+              "problema": 2,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 5,
+              "media_frazione": 1.0,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 0,
+                "100%": 5
+              }
+            },
+            {
+              "problema": 3,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 1,
+              "almeno_quattro_quinti": 0,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.34,
+              "mediana_frazione": 0.3,
+              "anche_top_problema": 1,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 2,
+                "[25%,50%)": 2,
+                "[50%,75%)": 1,
+                "[75%,100%)": 0,
+                "100%": 0
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 11,
+          "soglia_percentuale": 66.666667,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 11,
+              "voto_positivo": 11,
+              "almeno_meta": 11,
+              "almeno_quattro_quinti": 9,
+              "punteggio_pieno": 6,
+              "media_frazione": 0.863636,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 9,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 2,
+                "[75%,100%)": 3,
+                "100%": 6
+              }
+            },
+            {
+              "problema": 2,
+              "n": 11,
+              "voto_positivo": 11,
+              "almeno_meta": 11,
+              "almeno_quattro_quinti": 11,
+              "punteggio_pieno": 10,
+              "media_frazione": 0.981818,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 10,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 1,
+                "100%": 10
+              }
+            },
+            {
+              "problema": 3,
+              "n": 11,
+              "voto_positivo": 10,
+              "almeno_meta": 3,
+              "almeno_quattro_quinti": 0,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.318182,
+              "mediana_frazione": 0.2,
+              "anche_top_problema": 4,
+              "fasce_frazioni": {
+                "zero": 1,
+                "(0,25%)": 5,
+                "[25%,50%)": 2,
+                "[50%,75%)": 3,
+                "[75%,100%)": 0,
+                "100%": 0
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 25,
+          "soglia_percentuale": 53.333333,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 25,
+              "voto_positivo": 22,
+              "almeno_meta": 21,
+              "almeno_quattro_quinti": 10,
+              "punteggio_pieno": 7,
+              "media_frazione": 0.612,
+              "mediana_frazione": 0.5,
+              "anche_top_problema": 21,
+              "fasce_frazioni": {
+                "zero": 3,
+                "(0,25%)": 1,
+                "[25%,50%)": 0,
+                "[50%,75%)": 11,
+                "[75%,100%)": 3,
+                "100%": 7
+              }
+            },
+            {
+              "problema": 2,
+              "n": 25,
+              "voto_positivo": 25,
+              "almeno_meta": 25,
+              "almeno_quattro_quinti": 24,
+              "punteggio_pieno": 22,
+              "media_frazione": 0.972,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 22,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 2,
+                "100%": 22
+              }
+            },
+            {
+              "problema": 3,
+              "n": 25,
+              "voto_positivo": 22,
+              "almeno_meta": 7,
+              "almeno_quattro_quinti": 2,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.328,
+              "mediana_frazione": 0.2,
+              "anche_top_problema": 20,
+              "fasce_frazioni": {
+                "zero": 3,
+                "(0,25%)": 11,
+                "[25%,50%)": 4,
+                "[50%,75%)": 5,
+                "[75%,100%)": 2,
+                "100%": 0
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "anno": 2017,
+      "problemi": 3,
+      "record_fonte": 139,
+      "completi": 139,
+      "incompleti_esclusi": 0,
+      "massimi_nominali": [
+        10,
+        10,
+        10
+      ],
+      "scale_stato": "verificato_tabellone",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 5,
+          "soglia_percentuale": 90.0,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 5,
+              "media_frazione": 1.0,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 0,
+                "100%": 5
+              }
+            },
+            {
+              "problema": 2,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.96,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 2,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 3,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.92,
+              "mediana_frazione": 0.9,
+              "anche_top_problema": 2,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 3,
+                "100%": 2
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 12,
+          "soglia_percentuale": 83.333333,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 12,
+              "voto_positivo": 12,
+              "almeno_meta": 12,
+              "almeno_quattro_quinti": 12,
+              "punteggio_pieno": 12,
+              "media_frazione": 1.0,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 12,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 0,
+                "100%": 12
+              }
+            },
+            {
+              "problema": 2,
+              "n": 12,
+              "voto_positivo": 12,
+              "almeno_meta": 12,
+              "almeno_quattro_quinti": 7,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.791667,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 7,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 5,
+                "[75%,100%)": 4,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 3,
+              "n": 12,
+              "voto_positivo": 12,
+              "almeno_meta": 12,
+              "almeno_quattro_quinti": 11,
+              "punteggio_pieno": 4,
+              "media_frazione": 0.9,
+              "mediana_frazione": 0.9,
+              "anche_top_problema": 9,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 7,
+                "100%": 4
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 22,
+          "soglia_percentuale": 73.333333,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 22,
+              "voto_positivo": 22,
+              "almeno_meta": 22,
+              "almeno_quattro_quinti": 21,
+              "punteggio_pieno": 20,
+              "media_frazione": 0.984091,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 20,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 2,
+                "100%": 20
+              }
+            },
+            {
+              "problema": 2,
+              "n": 22,
+              "voto_positivo": 22,
+              "almeno_meta": 19,
+              "almeno_quattro_quinti": 8,
+              "punteggio_pieno": 4,
+              "media_frazione": 0.672727,
+              "mediana_frazione": 0.65,
+              "anche_top_problema": 16,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 2,
+                "[25%,50%)": 1,
+                "[50%,75%)": 11,
+                "[75%,100%)": 4,
+                "100%": 4
+              }
+            },
+            {
+              "problema": 3,
+              "n": 22,
+              "voto_positivo": 22,
+              "almeno_meta": 22,
+              "almeno_quattro_quinti": 16,
+              "punteggio_pieno": 6,
+              "media_frazione": 0.85,
+              "mediana_frazione": 0.9,
+              "anche_top_problema": 12,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 6,
+                "[75%,100%)": 10,
+                "100%": 6
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "anno": 2018,
+      "problemi": 3,
+      "record_fonte": 36,
+      "completi": 36,
+      "incompleti_esclusi": 0,
+      "massimi_nominali": [
+        30,
+        30,
+        30
+      ],
+      "scale_stato": "provvisorio_da_confermare_su_fonte_xls",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 5,
+          "soglia_percentuale": 70.0,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.873333,
+              "mediana_frazione": 0.933333,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 3,
+                "100%": 1
+              }
+            },
+            {
+              "problema": 2,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.893333,
+              "mediana_frazione": 0.9,
+              "anche_top_problema": 4,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 2,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 3,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 2,
+              "almeno_quattro_quinti": 0,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.386667,
+              "mediana_frazione": 0.266667,
+              "anche_top_problema": 2,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 1,
+                "[25%,50%)": 2,
+                "[50%,75%)": 2,
+                "[75%,100%)": 0,
+                "100%": 0
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 10,
+          "soglia_percentuale": 57.777778,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 10,
+              "voto_positivo": 9,
+              "almeno_meta": 8,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.703333,
+              "mediana_frazione": 0.833333,
+              "anche_top_problema": 6,
+              "fasce_frazioni": {
+                "zero": 1,
+                "(0,25%)": 0,
+                "[25%,50%)": 1,
+                "[50%,75%)": 2,
+                "[75%,100%)": 5,
+                "100%": 1
+              }
+            },
+            {
+              "problema": 2,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.816667,
+              "mediana_frazione": 0.85,
+              "anche_top_problema": 10,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 4,
+                "[75%,100%)": 4,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 3,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 1,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.473333,
+              "mediana_frazione": 0.383333,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 1,
+                "[25%,50%)": 4,
+                "[50%,75%)": 3,
+                "[75%,100%)": 1,
+                "100%": 1
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 20,
+          "soglia_percentuale": 45.555556,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 20,
+              "voto_positivo": 19,
+              "almeno_meta": 13,
+              "almeno_quattro_quinti": 9,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.626667,
+              "mediana_frazione": 0.7,
+              "anche_top_problema": 14,
+              "fasce_frazioni": {
+                "zero": 1,
+                "(0,25%)": 2,
+                "[25%,50%)": 4,
+                "[50%,75%)": 4,
+                "[75%,100%)": 8,
+                "100%": 1
+              }
+            },
+            {
+              "problema": 2,
+              "n": 20,
+              "voto_positivo": 19,
+              "almeno_meta": 18,
+              "almeno_quattro_quinti": 9,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.713333,
+              "mediana_frazione": 0.666667,
+              "anche_top_problema": 18,
+              "fasce_frazioni": {
+                "zero": 1,
+                "(0,25%)": 0,
+                "[25%,50%)": 1,
+                "[50%,75%)": 9,
+                "[75%,100%)": 6,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 3,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 1,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.415,
+              "mediana_frazione": 0.383333,
+              "anche_top_problema": 16,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 4,
+                "[25%,50%)": 6,
+                "[50%,75%)": 8,
+                "[75%,100%)": 1,
+                "100%": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "anno": 2019,
+      "problemi": 3,
+      "record_fonte": 35,
+      "completi": 35,
+      "incompleti_esclusi": 0,
+      "massimi_nominali": [
+        10,
+        10,
+        10
+      ],
+      "scale_stato": "verificato_tabellone",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 5,
+          "soglia_percentuale": 76.666667,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.88,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 1,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 2,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 5,
+              "media_frazione": 1.0,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 0,
+                "100%": 5
+              }
+            },
+            {
+              "problema": 3,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 4,
+              "almeno_quattro_quinti": 3,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.71,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 1,
+                "[50%,75%)": 1,
+                "[75%,100%)": 3,
+                "100%": 0
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 10,
+          "soglia_percentuale": 53.333333,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 8,
+              "punteggio_pieno": 6,
+              "media_frazione": 0.906667,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 8,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 3,
+                "100%": 6
+              }
+            },
+            {
+              "problema": 2,
+              "n": 10,
+              "voto_positivo": 8,
+              "almeno_meta": 6,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 5,
+              "media_frazione": 0.62,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 6,
+              "fasce_frazioni": {
+                "zero": 2,
+                "(0,25%)": 0,
+                "[25%,50%)": 2,
+                "[50%,75%)": 1,
+                "[75%,100%)": 0,
+                "100%": 5
+              }
+            },
+            {
+              "problema": 3,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 7,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.605,
+              "mediana_frazione": 0.65,
+              "anche_top_problema": 8,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 1,
+                "[25%,50%)": 2,
+                "[50%,75%)": 3,
+                "[75%,100%)": 4,
+                "100%": 0
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 21,
+          "soglia_percentuale": 40.0,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 21,
+              "voto_positivo": 21,
+              "almeno_meta": 20,
+              "almeno_quattro_quinti": 16,
+              "punteggio_pieno": 9,
+              "media_frazione": 0.861905,
+              "mediana_frazione": 0.9,
+              "anche_top_problema": 17,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 1,
+                "[50%,75%)": 3,
+                "[75%,100%)": 8,
+                "100%": 9
+              }
+            },
+            {
+              "problema": 2,
+              "n": 21,
+              "voto_positivo": 15,
+              "almeno_meta": 8,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 5,
+              "media_frazione": 0.428571,
+              "mediana_frazione": 0.3,
+              "anche_top_problema": 15,
+              "fasce_frazioni": {
+                "zero": 6,
+                "(0,25%)": 0,
+                "[25%,50%)": 7,
+                "[50%,75%)": 2,
+                "[75%,100%)": 1,
+                "100%": 5
+              }
+            },
+            {
+              "problema": 3,
+              "n": 21,
+              "voto_positivo": 20,
+              "almeno_meta": 7,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.428571,
+              "mediana_frazione": 0.35,
+              "anche_top_problema": 16,
+              "fasce_frazioni": {
+                "zero": 1,
+                "(0,25%)": 2,
+                "[25%,50%)": 11,
+                "[50%,75%)": 3,
+                "[75%,100%)": 4,
+                "100%": 0
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "anno": 2020,
+      "problemi": 3,
+      "record_fonte": 101,
+      "completi": 101,
+      "incompleti_esclusi": 0,
+      "massimi_nominali": [
+        10,
+        10,
+        10
+      ],
+      "scale_stato": "verificato_tabellone",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 6,
+          "soglia_percentuale": 60.0,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 6,
+              "voto_positivo": 6,
+              "almeno_meta": 6,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.833333,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 0,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 6,
+                "100%": 0
+              }
+            },
+            {
+              "problema": 2,
+              "n": 6,
+              "voto_positivo": 6,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.816667,
+              "mediana_frazione": 0.9,
+              "anche_top_problema": 4,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 1,
+                "[50%,75%)": 1,
+                "[75%,100%)": 2,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 3,
+              "n": 6,
+              "voto_positivo": 6,
+              "almeno_meta": 4,
+              "almeno_quattro_quinti": 0,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.45,
+              "mediana_frazione": 0.5,
+              "anche_top_problema": 1,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 1,
+                "[25%,50%)": 1,
+                "[50%,75%)": 4,
+                "[75%,100%)": 0,
+                "100%": 0
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 10,
+          "soglia_percentuale": 56.666667,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 9,
+              "almeno_quattro_quinti": 9,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.82,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 9,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 1,
+                "[50%,75%)": 0,
+                "[75%,100%)": 7,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 2,
+              "n": 10,
+              "voto_positivo": 9,
+              "almeno_meta": 7,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.655,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 6,
+              "fasce_frazioni": {
+                "zero": 1,
+                "(0,25%)": 1,
+                "[25%,50%)": 1,
+                "[50%,75%)": 2,
+                "[75%,100%)": 3,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 3,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 6,
+              "almeno_quattro_quinti": 1,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.47,
+              "mediana_frazione": 0.5,
+              "anche_top_problema": 6,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 2,
+                "[25%,50%)": 2,
+                "[50%,75%)": 5,
+                "[75%,100%)": 1,
+                "100%": 0
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 20,
+          "soglia_percentuale": 40.0,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 19,
+              "almeno_quattro_quinti": 17,
+              "punteggio_pieno": 4,
+              "media_frazione": 0.805,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 17,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 1,
+                "[50%,75%)": 2,
+                "[75%,100%)": 13,
+                "100%": 4
+              }
+            },
+            {
+              "problema": 2,
+              "n": 20,
+              "voto_positivo": 17,
+              "almeno_meta": 11,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.4925,
+              "mediana_frazione": 0.525,
+              "anche_top_problema": 12,
+              "fasce_frazioni": {
+                "zero": 3,
+                "(0,25%)": 5,
+                "[25%,50%)": 1,
+                "[50%,75%)": 5,
+                "[75%,100%)": 3,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 3,
+              "n": 20,
+              "voto_positivo": 19,
+              "almeno_meta": 9,
+              "almeno_quattro_quinti": 1,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.385,
+              "mediana_frazione": 0.35,
+              "anche_top_problema": 13,
+              "fasce_frazioni": {
+                "zero": 1,
+                "(0,25%)": 6,
+                "[25%,50%)": 4,
+                "[50%,75%)": 8,
+                "[75%,100%)": 1,
+                "100%": 0
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "anno": 2021,
+      "problemi": 3,
+      "record_fonte": 122,
+      "completi": 101,
+      "incompleti_esclusi": 21,
+      "massimi_nominali": [
+        10,
+        12,
+        12
+      ],
+      "scale_stato": "verificato_tabellone",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 5,
+          "soglia_percentuale": 91.111111,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.92,
+              "mediana_frazione": 0.9,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 4,
+                "100%": 1
+              }
+            },
+            {
+              "problema": 2,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 5,
+              "media_frazione": 1.0,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 0,
+                "100%": 5
+              }
+            },
+            {
+              "problema": 3,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.95,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 4,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 2,
+                "100%": 3
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 10,
+          "soglia_percentuale": 81.388889,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 10,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.92,
+              "mediana_frazione": 0.9,
+              "anche_top_problema": 10,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 8,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 2,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 9,
+              "punteggio_pieno": 9,
+              "media_frazione": 0.966667,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 9,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 0,
+                "100%": 9
+              }
+            },
+            {
+              "problema": 3,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 4,
+              "media_frazione": 0.825,
+              "mediana_frazione": 0.875,
+              "anche_top_problema": 8,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 4,
+                "[75%,100%)": 2,
+                "100%": 4
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 24,
+          "soglia_percentuale": 63.333333,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 24,
+              "voto_positivo": 24,
+              "almeno_meta": 23,
+              "almeno_quattro_quinti": 22,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.875,
+              "mediana_frazione": 0.9,
+              "anche_top_problema": 22,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 1,
+                "[50%,75%)": 1,
+                "[75%,100%)": 19,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 2,
+              "n": 24,
+              "voto_positivo": 24,
+              "almeno_meta": 24,
+              "almeno_quattro_quinti": 17,
+              "punteggio_pieno": 17,
+              "media_frazione": 0.899306,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 17,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 7,
+                "[75%,100%)": 0,
+                "100%": 17
+              }
+            },
+            {
+              "problema": 3,
+              "n": 24,
+              "voto_positivo": 22,
+              "almeno_meta": 15,
+              "almeno_quattro_quinti": 7,
+              "punteggio_pieno": 4,
+              "media_frazione": 0.555556,
+              "mediana_frazione": 0.520833,
+              "anche_top_problema": 15,
+              "fasce_frazioni": {
+                "zero": 2,
+                "(0,25%)": 2,
+                "[25%,50%)": 5,
+                "[50%,75%)": 8,
+                "[75%,100%)": 3,
+                "100%": 4
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "anno": 2022,
+      "problemi": 3,
+      "record_fonte": 93,
+      "completi": 92,
+      "incompleti_esclusi": 1,
+      "massimi_nominali": [
+        10,
+        10,
+        10
+      ],
+      "scale_stato": "verificato_tabellone",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 5,
+          "soglia_percentuale": 68.333333,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 4,
+              "almeno_quattro_quinti": 3,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.82,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 1,
+                "[50%,75%)": 1,
+                "[75%,100%)": 0,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 2,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 2,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.81,
+              "mediana_frazione": 0.75,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 2,
+                "[75%,100%)": 3,
+                "100%": 0
+              }
+            },
+            {
+              "problema": 3,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 2,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.78,
+              "mediana_frazione": 0.75,
+              "anche_top_problema": 1,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 2,
+                "[75%,100%)": 3,
+                "100%": 0
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 11,
+          "soglia_percentuale": 61.666667,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 11,
+              "voto_positivo": 11,
+              "almeno_meta": 8,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 5,
+              "media_frazione": 0.745455,
+              "mediana_frazione": 0.7,
+              "anche_top_problema": 7,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 3,
+                "[50%,75%)": 3,
+                "[75%,100%)": 0,
+                "100%": 5
+              }
+            },
+            {
+              "problema": 2,
+              "n": 11,
+              "voto_positivo": 11,
+              "almeno_meta": 9,
+              "almeno_quattro_quinti": 3,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.636364,
+              "mediana_frazione": 0.7,
+              "anche_top_problema": 6,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 2,
+                "[50%,75%)": 5,
+                "[75%,100%)": 4,
+                "100%": 0
+              }
+            },
+            {
+              "problema": 3,
+              "n": 11,
+              "voto_positivo": 11,
+              "almeno_meta": 9,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.745455,
+              "mediana_frazione": 0.75,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 2,
+                "[50%,75%)": 3,
+                "[75%,100%)": 6,
+                "100%": 0
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 21,
+          "soglia_percentuale": 43.333333,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 21,
+              "voto_positivo": 19,
+              "almeno_meta": 13,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 5,
+              "media_frazione": 0.585714,
+              "mediana_frazione": 0.6,
+              "anche_top_problema": 18,
+              "fasce_frazioni": {
+                "zero": 2,
+                "(0,25%)": 1,
+                "[25%,50%)": 5,
+                "[50%,75%)": 7,
+                "[75%,100%)": 1,
+                "100%": 5
+              }
+            },
+            {
+              "problema": 2,
+              "n": 21,
+              "voto_positivo": 19,
+              "almeno_meta": 14,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.533333,
+              "mediana_frazione": 0.55,
+              "anche_top_problema": 14,
+              "fasce_frazioni": {
+                "zero": 2,
+                "(0,25%)": 1,
+                "[25%,50%)": 4,
+                "[50%,75%)": 9,
+                "[75%,100%)": 5,
+                "100%": 0
+              }
+            },
+            {
+              "problema": 3,
+              "n": 21,
+              "voto_positivo": 20,
+              "almeno_meta": 18,
+              "almeno_quattro_quinti": 8,
+              "punteggio_pieno": 0,
+              "media_frazione": 0.707143,
+              "mediana_frazione": 0.75,
+              "anche_top_problema": 17,
+              "fasce_frazioni": {
+                "zero": 1,
+                "(0,25%)": 0,
+                "[25%,50%)": 2,
+                "[50%,75%)": 7,
+                "[75%,100%)": 11,
+                "100%": 0
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "anno": 2023,
+      "problemi": 3,
+      "record_fonte": 107,
+      "completi": 107,
+      "incompleti_esclusi": 0,
+      "massimi_nominali": [
+        10,
+        10,
+        10
+      ],
+      "scale_stato": "verificato_tabellone",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 5,
+          "soglia_percentuale": 78.333333,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.882,
+              "mediana_frazione": 0.96,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 2,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 2,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 4,
+              "media_frazione": 0.972,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 4,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 1,
+                "100%": 4
+              }
+            },
+            {
+              "problema": 3,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.87,
+              "mediana_frazione": 0.85,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 4,
+                "100%": 1
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 10,
+          "soglia_percentuale": 75.333333,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 8,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.859,
+              "mediana_frazione": 0.845,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 7,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 2,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 8,
+              "punteggio_pieno": 5,
+              "media_frazione": 0.89,
+              "mediana_frazione": 0.96,
+              "anche_top_problema": 6,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 2,
+                "[75%,100%)": 3,
+                "100%": 5
+              }
+            },
+            {
+              "problema": 3,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.755,
+              "mediana_frazione": 0.775,
+              "anche_top_problema": 6,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 4,
+                "[75%,100%)": 4,
+                "100%": 2
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 20,
+          "soglia_percentuale": 61.666667,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 18,
+              "almeno_quattro_quinti": 14,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.788,
+              "mediana_frazione": 0.84,
+              "anche_top_problema": 14,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 2,
+                "[50%,75%)": 2,
+                "[75%,100%)": 13,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 2,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 20,
+              "almeno_quattro_quinti": 16,
+              "punteggio_pieno": 8,
+              "media_frazione": 0.875,
+              "mediana_frazione": 0.85,
+              "anche_top_problema": 16,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 3,
+                "[75%,100%)": 9,
+                "100%": 8
+              }
+            },
+            {
+              "problema": 3,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 15,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.6025,
+              "mediana_frazione": 0.6,
+              "anche_top_problema": 11,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 2,
+                "[25%,50%)": 3,
+                "[50%,75%)": 8,
+                "[75%,100%)": 5,
+                "100%": 2
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "anno": 2024,
+      "problemi": 3,
+      "record_fonte": 102,
+      "completi": 102,
+      "incompleti_esclusi": 0,
+      "massimi_nominali": [
+        30,
+        10,
+        10
+      ],
+      "scale_stato": "verificato_tabellone",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 5,
+          "soglia_percentuale": 76.666667,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.886667,
+              "mediana_frazione": 0.833333,
+              "anche_top_problema": 4,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 3,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 2,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 4,
+              "almeno_quattro_quinti": 3,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.784,
+              "mediana_frazione": 0.9,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 1,
+                "[50%,75%)": 1,
+                "[75%,100%)": 1,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 3,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 3,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.82,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 1,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 3,
+                "100%": 1
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 10,
+          "soglia_percentuale": 71.777778,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.803333,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 7,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 3,
+                "[75%,100%)": 5,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 2,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 9,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.722,
+              "mediana_frazione": 0.74,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 1,
+                "[50%,75%)": 4,
+                "[75%,100%)": 3,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 3,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 7,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.825,
+              "mediana_frazione": 0.825,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 2,
+                "[75%,100%)": 6,
+                "100%": 2
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 20,
+          "soglia_percentuale": 64.888889,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 20,
+              "almeno_quattro_quinti": 8,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.781667,
+              "mediana_frazione": 0.766667,
+              "anche_top_problema": 15,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 8,
+                "[75%,100%)": 9,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 2,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 15,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.624,
+              "mediana_frazione": 0.62,
+              "anche_top_problema": 11,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 1,
+                "[25%,50%)": 4,
+                "[50%,75%)": 9,
+                "[75%,100%)": 4,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 3,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 20,
+              "almeno_quattro_quinti": 13,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.7925,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 13,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 6,
+                "[75%,100%)": 12,
+                "100%": 2
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "anno": 2025,
+      "problemi": 3,
+      "record_fonte": 110,
+      "completi": 109,
+      "incompleti_esclusi": 1,
+      "massimi_nominali": [
+        10,
+        10,
+        10
+      ],
+      "scale_stato": "verificato_tabellone",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 6,
+          "soglia_percentuale": 86.666667,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 6,
+              "voto_positivo": 6,
+              "almeno_meta": 6,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 6,
+              "media_frazione": 1.0,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 6,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 0,
+                "100%": 6
+              }
+            },
+            {
+              "problema": 2,
+              "n": 6,
+              "voto_positivo": 6,
+              "almeno_meta": 6,
+              "almeno_quattro_quinti": 6,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.916667,
+              "mediana_frazione": 0.94,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 3,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 3,
+              "n": 6,
+              "voto_positivo": 6,
+              "almeno_meta": 6,
+              "almeno_quattro_quinti": 3,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.783333,
+              "mediana_frazione": 0.75,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 3,
+                "[75%,100%)": 2,
+                "100%": 1
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 10,
+          "soglia_percentuale": 79.333333,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 10,
+              "punteggio_pieno": 10,
+              "media_frazione": 1.0,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 10,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 0,
+                "100%": 10
+              }
+            },
+            {
+              "problema": 2,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 8,
+              "punteggio_pieno": 3,
+              "media_frazione": 0.866,
+              "mediana_frazione": 0.85,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 6,
+                "100%": 3
+              }
+            },
+            {
+              "problema": 3,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.73,
+              "mediana_frazione": 0.7,
+              "anche_top_problema": 7,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 6,
+                "[75%,100%)": 3,
+                "100%": 1
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 20,
+          "soglia_percentuale": 66.666667,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 20,
+              "almeno_quattro_quinti": 19,
+              "punteggio_pieno": 18,
+              "media_frazione": 0.9817,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 18,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 1,
+                "100%": 18
+              }
+            },
+            {
+              "problema": 2,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 20,
+              "almeno_quattro_quinti": 13,
+              "punteggio_pieno": 4,
+              "media_frazione": 0.794,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 15,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 5,
+                "[75%,100%)": 11,
+                "100%": 4
+              }
+            },
+            {
+              "problema": 3,
+              "n": 20,
+              "voto_positivo": 20,
+              "almeno_meta": 15,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.575,
+              "mediana_frazione": 0.6,
+              "anche_top_problema": 15,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 2,
+                "[25%,50%)": 3,
+                "[50%,75%)": 11,
+                "[75%,100%)": 3,
+                "100%": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "anno": 2026,
+      "problemi": 3,
+      "record_fonte": 105,
+      "completi": 105,
+      "incompleti_esclusi": 0,
+      "massimi_nominali": [
+        30,
+        30,
+        30
+      ],
+      "scale_stato": "verificato_tabellone",
+      "metodo": "media_aritmetica_frazioni",
+      "top": {
+        "5": {
+          "effettivi": 5,
+          "soglia_percentuale": 82.222222,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 3,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.846667,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 3,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 2,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 2,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 4,
+              "media_frazione": 0.993333,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 4,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 1,
+                "100%": 4
+              }
+            },
+            {
+              "problema": 3,
+              "n": 5,
+              "voto_positivo": 5,
+              "almeno_meta": 5,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.786667,
+              "mediana_frazione": 0.8,
+              "anche_top_problema": 4,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 1,
+                "[75%,100%)": 3,
+                "100%": 1
+              }
+            }
+          ]
+        },
+        "10": {
+          "effettivi": 10,
+          "soglia_percentuale": 75.0,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 4,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.753333,
+              "mediana_frazione": 0.733333,
+              "anche_top_problema": 9,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 5,
+                "[75%,100%)": 3,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 2,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 10,
+              "punteggio_pieno": 8,
+              "media_frazione": 0.993333,
+              "mediana_frazione": 1.0,
+              "anche_top_problema": 8,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 0,
+                "[75%,100%)": 2,
+                "100%": 8
+              }
+            },
+            {
+              "problema": 3,
+              "n": 10,
+              "voto_positivo": 10,
+              "almeno_meta": 10,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.723333,
+              "mediana_frazione": 0.775,
+              "anche_top_problema": 5,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 0,
+                "[50%,75%)": 4,
+                "[75%,100%)": 5,
+                "100%": 1
+              }
+            }
+          ]
+        },
+        "20": {
+          "effettivi": 21,
+          "soglia_percentuale": 53.333333,
+          "criterio_ex_aequo": "inclusi",
+          "per_problema": [
+            {
+              "problema": 1,
+              "n": 21,
+              "voto_positivo": 21,
+              "almeno_meta": 14,
+              "almeno_quattro_quinti": 5,
+              "punteggio_pieno": 2,
+              "media_frazione": 0.590476,
+              "mediana_frazione": 0.566667,
+              "anche_top_problema": 14,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 2,
+                "[25%,50%)": 5,
+                "[50%,75%)": 8,
+                "[75%,100%)": 4,
+                "100%": 2
+              }
+            },
+            {
+              "problema": 2,
+              "n": 21,
+              "voto_positivo": 21,
+              "almeno_meta": 19,
+              "almeno_quattro_quinti": 17,
+              "punteggio_pieno": 10,
+              "media_frazione": 0.9,
+              "mediana_frazione": 0.966667,
+              "anche_top_problema": 15,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 0,
+                "[25%,50%)": 2,
+                "[50%,75%)": 0,
+                "[75%,100%)": 9,
+                "100%": 10
+              }
+            },
+            {
+              "problema": 3,
+              "n": 21,
+              "voto_positivo": 21,
+              "almeno_meta": 17,
+              "almeno_quattro_quinti": 7,
+              "punteggio_pieno": 1,
+              "media_frazione": 0.623016,
+              "mediana_frazione": 0.7,
+              "anche_top_problema": 13,
+              "fasce_frazioni": {
+                "zero": 0,
+                "(0,25%)": 3,
+                "[25%,50%)": 1,
+                "[50%,75%)": 8,
+                "[75%,100%)": 8,
+                "100%": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

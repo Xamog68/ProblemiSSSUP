@@ -13,9 +13,14 @@
   <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
   <script defer src="dati/manifest.js"></script>
   <script defer src="dati/statistiche/indice.js"></script>
-  <script defer src="assets/site.js"></script>
+  <!-- SSSUP-VISTE-CONVENZIONALI-20261226: indice sincrono prima di site.js -->
+<script src="dati/statistiche/indice_convenzionale.js" defer></script>
+<script defer src="assets/site.js"></script>
   <link rel="stylesheet" href="assets/statistiche.css">
   <script defer src="assets/statistiche.js"></script>
+<!-- SSSUP-VISTE-CONVENZIONALI-20261226: estensione visiva non distruttiva -->
+<script src="assets/statistiche_complete.js" defer></script>
+<link rel="stylesheet" href="assets/statistiche_complete.css">
 </head>
 <body>
   <header class="site-header">

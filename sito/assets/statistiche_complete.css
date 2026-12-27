@@ -1,0 +1,42 @@
+/* ProblemiSSSUP: estensione statistica uniforme, confinata alla sezione Statistiche. */
+.sssup-uniform {--u-ink:#193648;--u-faint:#667986;--u-line:#d8e4e6;--u-teal:#157d79;color:var(--u-ink);margin:1rem 0 1.4rem;line-height:1.55}
+.sssup-uniform h3{font-size:1.24rem;margin:.5rem 0 .4rem;color:var(--u-ink)}
+.sssup-uniform h4{font-size:1.06rem;margin:1.5rem 0 .45rem;color:var(--u-ink)}
+.sssup-u-heading {border-bottom:1px solid var(--u-line);padding-bottom:.55rem}
+.sssup-u-kicker {margin:.3rem 0 .55rem;font-size:.87rem;color:var(--u-faint)}
+.sssup-u-note{font-size:.84rem;color:var(--u-faint);line-height:1.55;margin:.42rem 0 .72rem}
+.sssup-u-warning{font-size:.9rem;border-left:3px solid #ca9357;padding:.4rem .65rem;background:rgba(207,160,91,.09);margin:.8rem 0}
+.sssup-u-plot{max-width:100%;margin:.5rem 0 1rem}
+.sssup-u-scroll{overflow-x:auto;border:1px solid var(--u-line);border-radius:8px;max-width:100%;background:#fff}
+.sssup-u-scroll svg{display:block;max-height:290px}
+.sssup-u-cumulative{display:block;width:100%;height:auto;max-height:310px;overflow:visible}
+.sssup-u-grid{stroke:#dbe5e8;stroke-width:1}
+.sssup-u-axis{fill:#637480;font-family:inherit;font-size:10px}
+.sssup-u-bar{fill:#388e88}
+.sssup-u-bar:hover{fill:#176f6c}
+.sssup-u-line{fill:none;stroke:#0f827b;stroke-width:3;stroke-linejoin:round}
+.sssup-u-dot{fill:#ffffff;stroke:#0f827b;stroke-width:2}
+.sssup-u-threshold{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin:.15rem 0 .3rem;font-size:.9rem}
+.sssup-u-threshold label{display:flex;gap:.7rem;align-items:center;flex:1;min-width:220px}
+.sssup-u-threshold input{flex:1;min-width:100px;accent-color:#147d78}
+.sssup-u-threshold output{font-weight:650;font-variant-numeric:tabular-nums}
+.sssup-u-switch{display:flex;flex-wrap:wrap;gap:.38rem;margin:.7rem 0 .3rem}
+.sssup-u-switch button{cursor:pointer;border:1px solid #cbd9dc;background:#fff;color:#245161;border-radius:20px;padding:.28rem .85rem;font:inherit;font-size:.9rem}
+.sssup-u-switch button[aria-pressed="true"]{background:#166a68;color:#fff;border-color:#166a68}
+.sssup-u-switch button:focus-visible{outline:2px solid #176a9b;outline-offset:3px}
+.sssup-u-table{width:100%;border-collapse:collapse;font-size:.9rem;margin:.6rem 0}
+.sssup-u-table thead th{text-align:left;color:#435969;border-bottom:1px solid #cbd9dc;padding:.45rem .45rem;font-weight:650}
+.sssup-u-table td{padding:.52rem .45rem;border-bottom:1px solid #e4e9ec;vertical-align:top}
+.sssup-u-table td:not(:first-child){font-variant-numeric:tabular-nums;white-space:nowrap}
+.sssup-u-table td:first-child{width:44%}
+.sssup-u-method{border-top:1px solid var(--u-line);margin-top:1.2rem;padding-top:.7rem;font-size:.87rem;color:#3c5361}
+.sssup-u-method summary{cursor:pointer;font-weight:600}
+.sssup-u-method p{margin:.5rem 0}
+@media (max-width:600px){.sssup-u-table{font-size:.78rem}.sssup-u-table td,.sssup-u-table th{padding:.34rem .21rem!important}.sssup-u-table td:not(:first-child){white-space:normal}.sssup-u-threshold label{width:100%}.sssup-uniform h3{font-size:1.12rem}}
+@media (prefers-color-scheme:dark){.sssup-uniform{--u-ink:#cce2eb;--u-faint:#abbcc7;--u-line:#3d5962}.sssup-u-scroll{background:#162b32}.sssup-u-grid{stroke:#3d5660}.sssup-u-axis{fill:#b5c7ce}.sssup-u-switch button{background:#142b36;color:#b9dbe0;border-color:#526c76}.sssup-u-switch button[aria-pressed="true"]{background:#0d7570;color:#fff}.sssup-u-warning{background:rgba(196,133,61,.16)}.sssup-u-table thead th{color:#bdced7}.sssup-u-table td{border-color:#3a525b}}
+
+.sssup-u-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:.75rem 0 1.15rem}
+.sssup-u-metric{display:flex;flex-direction:column;gap:.12rem;padding:.55rem .65rem;background:rgba(95,150,156,.07);border:1px solid var(--u-line);border-radius:8px}
+.sssup-u-metric span{font-size:.77rem;color:var(--u-faint)}
+.sssup-u-metric strong{font-size:1.04rem;font-variant-numeric:tabular-nums}
+@media (max-width:600px){.sssup-u-metrics{gap:.3rem}.sssup-u-metric{padding:.35rem}.sssup-u-metric span{font-size:.69rem}.sssup-u-metric strong{font-size:.86rem}}
